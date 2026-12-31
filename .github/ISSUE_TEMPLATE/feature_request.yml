@@ -1,0 +1,24 @@
+name: Feature idea
+description: Suggest a focused improvement to Grimoire
+title: "Idea: "
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+      description: Describe the reading or library task that is awkward today.
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: What would make it easier?
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Other approaches you considered
+    validations:
+      required: false

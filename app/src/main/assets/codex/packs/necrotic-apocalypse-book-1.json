@@ -1,0 +1,72 @@
+{
+  "format": "grimoire-character-pack",
+  "schemaVersion": 1,
+  "packId": "necrotic-apocalypse-ravenous-v1",
+  "bookTitle": "Necrotic Apocalypse: Ravenous",
+  "authors": "David Petrie",
+  "characters": [
+    {
+      "id": "digby-graves",
+      "name": "Digby Graves",
+      "aliases": "Digby",
+      "role": "Protagonist · Undead necromancer",
+      "description": "A medieval peasant who wakes centuries later as an undead man in modern Seattle. Digby has grand ideas about his own importance, fragmented memories of how he died, and a hunger that makes first impressions difficult.",
+      "details": "His old-world assumptions collide with contemporary life while necrotic magic gives him influence over the dead. Digby's challenge is both practical and moral: learn what happened to him, control the curse he helped unleash, and decide what leadership of the undead should mean.",
+      "spoilerWarning": "Book 1 reveals more about Digby's death and the origin of the outbreak."
+    },
+    {
+      "id": "becca",
+      "name": "Becca",
+      "aliases": "",
+      "role": "Supporting · Human survivor",
+      "description": "A modern survivor who becomes one of the people connected to Digby's attempts to navigate a world falling into chaos. Becca's caution and ability to make her own decisions keep her from becoming a simple sidekick to the undead protagonist.",
+      "details": "Her relationship with Digby develops amid mistrust, danger, and the unusual fact that he may be both a threat and a useful ally. This entry stays within the first-book premise and avoids later-series outcomes.",
+      "spoilerWarning": "Book 1 contains a major reveal about Becca's circumstances and choices."
+    },
+    {
+      "id": "alex",
+      "name": "Alex",
+      "aliases": "",
+      "role": "Supporting · Survivor",
+      "description": "A survivor whose point of view helps show how the outbreak looks to people who were not raised in Digby's distant past. Alex brings a grounded, contemporary perspective to the strange rules emerging around the undead.",
+      "details": "He is associated with a raven companion, giving his part of the story a memorable animal partnership. Add personal observations about his motivations and trust as you read.",
+      "spoilerWarning": "No later-volume information included."
+    },
+    {
+      "id": "alex-raven",
+      "name": "Alex's Raven",
+      "aliases": "Undead raven companion",
+      "role": "Companion · Undead animal",
+      "description": "A raven traveling with Alex during the outbreak. The bird gives the human survivors a different kind of companion from the people and zombies around them.",
+      "details": "The name is descriptive because source references consulted for this starter pack do not consistently identify the raven by a personal name. Rename this entry if your edition supplies one.",
+      "spoilerWarning": "No later-volume information included."
+    },
+    {
+      "id": "the-curse",
+      "name": "The Necrotic Curse",
+      "aliases": "The outbreak",
+      "role": "Threat · Supernatural contagion",
+      "description": "The spreading force that transforms the crisis into an undead apocalypse. Its effects are tied to Digby's powers and to the questions he has about his own return.",
+      "details": "Use this entry to track what the story establishes about transmission, undead behavior, and Digby's possible control over the growing horde. It is recorded as a world character so readers can keep its clues together.",
+      "spoilerWarning": "The curse's connection to Digby's history is explored across Book 1."
+    },
+    {
+      "id": "the-charismatic-hunter",
+      "name": "The Charismatic Hunter",
+      "aliases": "Digby's hunter",
+      "role": "Antagonist · Figure from Digby's past",
+      "description": "A persuasive hunter connected to the events that led to Digby's death. Digby's fragmented memories keep the man's identity and motives incomplete, but the encounter left a deep mark on the way Digby understands blame and betrayal.",
+      "details": "This is a role-based entry because the first-volume reference material consulted does not consistently identify the hunter by name. Add the canonical name from your edition if you have it to hand.",
+      "spoilerWarning": "Book 1 flashbacks reveal more about Digby's last days and the hunter's part in them."
+    },
+    {
+      "id": "undead-horse",
+      "name": "The Undead Horse",
+      "aliases": "",
+      "role": "Companion · Reanimated mount",
+      "description": "A reanimated horse that becomes part of Digby's unusual circle of allies. Its existence reflects how necrotic magic can turn a familiar creature into a practical companion in the new apocalypse.",
+      "details": "The mount adds a darkly comic contrast to the modern setting and gives Digby a way to move through a city in collapse. No personal name is assigned here because the sources did not establish one.",
+      "spoilerWarning": "No later-volume information included."
+    }
+  ]
+}

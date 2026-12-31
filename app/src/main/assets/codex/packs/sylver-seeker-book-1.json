@@ -1,0 +1,54 @@
+{
+  "format": "grimoire-character-pack",
+  "schemaVersion": 1,
+  "packId": "sylver-seeker-1-core-v1",
+  "bookTitle": "Sylver Seeker",
+  "authors": "Kennit Kenway",
+  "characters": [
+    {
+      "id": "sylver-sezari",
+      "name": "Sylver Sezari",
+      "aliases": "Sylver",
+      "role": "Protagonist · Arch-necromancer reborn",
+      "description": "An ancient necromancer unexpectedly returns to life in a world whose magic now follows rules he does not recognize. Sylver meets the new era with dry humor, careful observation, and a practical willingness to use whatever works.",
+      "details": "His former knowledge is formidable, yet his new body and the unfamiliar system limit what he can do. He is curious about how the world changed and whether anyone from his old life remains. His stated pragmatism is repeatedly tested by the people he chooses to protect.",
+      "spoilerWarning": "Book 1 reveals that Sylver's return is tied to another person's life and gives him a personal debt he intends to repay."
+    },
+    {
+      "id": "ciege",
+      "name": "Ciege",
+      "aliases": "",
+      "role": "Supporting · Blacksmith",
+      "description": "A young blacksmith whose body becomes the vessel for Sylver's unexpected return. Ciege's interrupted life and the people he left behind give Sylver a personal responsibility that is more difficult than simply learning the new system.",
+      "details": "Ciege's history, craft, and relationships matter to Sylver's choices. Their situation raises questions about identity and consent, especially as Sylver uses the body to navigate the world and later works to restore what was taken.",
+      "spoilerWarning": "Book 1 spoilers about Sylver's possession of Ciege's body and their later confrontation with the consequences."
+    },
+    {
+      "id": "lola-aeyra",
+      "name": "Lola Aeyra",
+      "aliases": "Lola",
+      "role": "Supporting · Enchanter and ally",
+      "description": "A capable enchanter who recognizes that Sylver's identity and magical skill do not match his apparent level. She can contribute expertise while remaining willing to question what he is asking her to do.",
+      "details": "Lola is one of the people who reconnects Sylver to the changed world. Her work and choices are her own, and Sylver's requests put real demands on her knowledge and trust.",
+      "spoilerWarning": "Major Book 1 spoilers about Lola's fate and Sylver's attempt to bring her back."
+    },
+    {
+      "id": "yeva",
+      "name": "Yeva",
+      "aliases": "",
+      "role": "Supporting · Ciege's wife",
+      "description": "Ciege's wife, whose relationship with him gives Sylver's borrowed life stakes beyond the body itself. Yeva has endured a dangerous and isolating situation and must decide how to respond when the person she loves returns changed.",
+      "details": "Her feelings and choices are not a reward for Sylver's magic. The story treats her as a person who has to process loss, fear, and an impossible reunion in her own time.",
+      "spoilerWarning": "Book 1 spoilers about Yeva, Ciege, and Sylver's return."
+    },
+    {
+      "id": "the-regressor",
+      "name": "The Regressor",
+      "aliases": "The time-looping mage",
+      "role": "Antagonist · Returning rival",
+      "description": "A powerful figure whose repeated attempts to change events bring him into conflict with Sylver and his old companions. His goal may sound world-saving, but the people he is willing to sacrifice do not accept his methods.",
+      "details": "The opening conflict establishes Sylver's values through opposition. Sylver does not consider a grand cause sufficient justification for killing the people closest to him.",
+      "spoilerWarning": "Book 1 opening spoilers about the conflict between Sylver and the Regressor."
+    }
+  ]
+}

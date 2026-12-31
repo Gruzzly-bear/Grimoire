@@ -1,0 +1,18 @@
+{
+  "format": "grimoire-character-pack",
+  "schemaVersion": 1,
+  "packId": "the-wandering-inn-book-1-core",
+  "bookTitle": "The Wandering Inn",
+  "authors": "pirateaba",
+  "characters": [
+    {
+      "id": "erin-solstice",
+      "name": "Erin Solstice",
+      "aliases": "Erin",
+      "role": "Innkeeper",
+      "description": "Transported to a world of classes and levels, Erin finds an abandoned inn and begins making it a place for people to gather.",
+      "details": "Starter entry based on Book 1, Part 1. Add your own notes as you read.",
+      "spoilerWarning": ""
+    }
+  ]
+}

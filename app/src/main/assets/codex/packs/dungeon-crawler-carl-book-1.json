@@ -1,0 +1,243 @@
+{
+  "format": "grimoire-character-pack",
+  "schemaVersion": 1,
+  "packId": "dungeon-crawler-carl-book-1-core",
+  "bookTitle": "Dungeon Crawler Carl",
+  "authors": "Matt Dinniman",
+  "characters": [
+    {
+      "id": "carl",
+      "name": "Carl",
+      "aliases": "",
+      "role": "Crawler",
+      "description": "A former Coast Guard technician who enters the World Dungeon in borrowed clothes while trying to keep Princess Donut alive. Carl is inventive, stubborn, and quick with a plan, but the dungeon keeps forcing him to weigh immediate survival against the people around him.",
+      "details": "He distrusts the show's incentives and resists treating other crawlers as disposable. His humor is often a pressure valve, while anger at the system can spill onto people who are also trapped inside it. Track how he uses the environment, exploits system rules, and decides which risks are worth taking.",
+      "spoilerWarning": ""
+    },
+    {
+      "id": "princess-donut",
+      "name": "Princess Donut",
+      "aliases": "Donut",
+      "role": "Cat and crawler",
+      "description": "A pampered show cat who becomes a talking crawler after the dungeon begins. Donut is theatrical, proud, and exceptionally confident in her own importance, but her attachment to Carl is real and increasingly reciprocal.",
+      "details": "Her high charisma and performance instincts affect how monsters and the dungeon's audience respond to her. Donut's social skills and appetite for familiar television give her ways to influence events that have little to do with brute force.",
+      "spoilerWarning": ""
+    },
+    {
+      "id": "mordecai",
+      "name": "Mordecai",
+      "aliases": "",
+      "role": "Guide · Tutorial Guild Master",
+      "description": "An alien dungeon guide who explains the crawl's rules, class choices, and immediate survival problems to Carl and Donut. Mordecai has seen the dungeon from the inside and treats practical preparation as a matter of life and death.",
+      "details": "His dry, sometimes weary manner hides deep experience with the system. He helps the pair navigate choices while having his own interests and limits. The relationship is built on useful guidance rather than unquestioning trust.",
+      "spoilerWarning": "Book 1 reveals more about Mordecai's history in the crawl and why his freedom matters."
+    },
+    {
+      "id": "mongo",
+      "name": "Mongo",
+      "aliases": "",
+      "role": "Companion · Velociraptor",
+      "description": "A dangerous dinosaur companion whose early behavior is all teeth and aggression. Training, patience, and the dungeon's strange pet rules gradually turn Mongo into a chaotic member of Carl and Donut's party.",
+      "details": "Mongo's animal instincts remain important even as he becomes more capable. His relationship with Donut gives the cat another responsibility beyond surviving the next encounter.",
+      "spoilerWarning": "Mongo's acquisition and early bonding moments are Book 1 spoilers."
+    },
+    {
+      "id": "zev",
+      "name": "Zev",
+      "aliases": "",
+      "role": "Supporting · Kua-tin liaison",
+      "description": "A small alien liaison assigned to help crawlers interface with the dungeon's operators. Zev is constrained by the role she has been given, but her conversations with Carl and Donut reveal sympathy and personal vulnerability.",
+      "details": "Carl's anger at the system sometimes lands on Zev, even though she did not create the rules. Donut's interest in television gives Zev a route to connect with them beyond official explanations.",
+      "spoilerWarning": "Zev's position and the pressure on her family become clearer during Book 1."
+    },
+    {
+      "id": "odette",
+      "name": "Odette",
+      "aliases": "",
+      "role": "Supporting · Dungeon broadcaster",
+      "description": "A former crawler turned media host who understands both the dungeon's violence and the audience watching it. Odette can offer information and opportunity, though every public interaction is also shaped by entertainment and leverage.",
+      "details": "Her experience makes her advice valuable, but Carl has reason to question what is being staged and what is sincere. She helps frame the crawl as a broadcast industry as well as a survival contest.",
+      "spoilerWarning": "Book 1 introduces the terms of Odette's deal with the dungeon."
+    },
+    {
+      "id": "hekla",
+      "name": "Hekla",
+      "aliases": "",
+      "role": "Supporting · Crawler and party leader",
+      "description": "A capable crawler from Iceland who leads an all-women party. Hekla is practical and tactically alert, with priorities that do not always align with Carl's sense of fairness.",
+      "details": "Her party provides a comparison for how other survivors adapt to the dungeon. Hekla's choices are shaped by pressure and calculation, which makes her neither an easy villain nor a simple ally.",
+      "spoilerWarning": "Later Book 1 reveals important context about Hekla's early losses."
+    },
+    {
+      "id": "imani",
+      "name": "Imani",
+      "aliases": "",
+      "role": "Supporting · Meadow Lark survivor",
+      "description": "A nurse among the people connected to Meadow Lark, an elder-care home whose residents and staff are caught in the dungeon. Imani brings care work and responsibility into a story where combat ability can dominate attention.",
+      "details": "The Meadow Lark group broadens the story's view of survival beyond the main duo. Their vulnerability makes the dungeon's choices more personal and raises the stakes for crawlers who might otherwise focus only on themselves.",
+      "spoilerWarning": "Book 1 developments involving Meadow Lark are protected here."
+    },
+    {
+      "id": "frank-q",
+      "name": "Frank Q",
+      "aliases": "",
+      "role": "Antagonist · Crawler",
+      "description": "A crawler who presents himself as an authority figure while hunting weaker survivors for their equipment and progress. His approach treats other people as resources within the game's incentive structure.",
+      "details": "Frank and Maggie My create a sharp contrast with Carl, who is also learning to use violence but remains troubled by what the system rewards. Their actions force him to decide what kind of crawler he is willing to become.",
+      "spoilerWarning": "Major Book 1 spoilers about Frank and Maggie's history and actions."
+    },
+    {
+      "id": "maggie-my",
+      "name": "Maggie My",
+      "aliases": "",
+      "role": "Antagonist · Crawler",
+      "description": "Frank Q's partner in a predatory crawler team. Together they exploit the trust people place in apparent helpers, making their presence dangerous even before a fight begins.",
+      "details": "Maggie is more complicated than the first impression she gives. The story uses her choices to ask how fear and survival pressure can be used to excuse harm.",
+      "spoilerWarning": "Major Book 1 spoilers about Maggie's family and decisions."
+    },
+    {
+      "id": "beatrice",
+      "name": "Beatrice",
+      "aliases": "Bea; Miss Beatrice",
+      "role": "Supporting · Carl's former partner",
+      "description": "Carl's ex-girlfriend and the person whose prize cat is Princess Donut. Bea is absent from the dungeon's action, but her choices and shared history with Carl shape the emotional starting point for his partnership with Donut.",
+      "details": "The early setup can make Bea seem like a simple source of resentment. Carl's memories and reactions gradually show that their relationship was more complicated than a clean breakup, and his anger is not the only feeling he carries.",
+      "spoilerWarning": "Book 1 revelations about Bea's recent actions and Carl's relationship with her."
+    },
+    {
+      "id": "yvette",
+      "name": "Yvette",
+      "aliases": "",
+      "role": "Supporting · Crawler child",
+      "description": "The teenage daughter of Frank Q and Maggie My. Yvette becomes caught in the consequences of her parents' predatory approach to the dungeon and is used by them to support a false account of their actions.",
+      "details": "Carl's response to Yvette is one of the clearest tests of what he will do when helping someone may put him and Donut in danger. Her story adds moral weight to the conflict with Frank and Maggie.",
+      "spoilerWarning": "Major Book 1 spoilers about Yvette's fate and her parents' actions."
+    },
+    {
+      "id": "brandon-andrews",
+      "name": "Brandon Andrews",
+      "aliases": "Brandon",
+      "role": "Supporting · Meadow Lark survivor",
+      "description": "A survivor connected to the Meadow Lark assisted-living community. Brandon and the others represent people whose lives were thrown into the dungeon with little preparation or combat experience.",
+      "details": "He is part of the larger human ensemble that Carl encounters. Their group puts practical care, coordination, and protecting less capable people alongside the dungeon's usual focus on leveling and loot.",
+      "spoilerWarning": "Book 1 spoilers about the Meadow Lark survivors and their floor transition."
+    },
+    {
+      "id": "chris-andrews",
+      "name": "Chris Andrews",
+      "aliases": "Chris",
+      "role": "Supporting · Meadow Lark survivor",
+      "description": "A member of the Meadow Lark group and Brandon's brother. Chris faces the same sudden shift from ordinary life to a televised survival contest, but brings his own reactions and judgment to the group.",
+      "details": "His family bond with Brandon gives the Meadow Lark party an anchor as they work together. The group is a reminder that being a survivor does not automatically make someone a willing adventurer.",
+      "spoilerWarning": "Book 1 spoilers about the Meadow Lark party's losses and survival."
+    },
+    {
+      "id": "elle-mcgibbons",
+      "name": "Elle McGibbons",
+      "aliases": "Elle; Mrs. McGibbons",
+      "role": "Supporting · Meadow Lark resident",
+      "description": "An older Meadow Lark resident who enters the dungeon with the staff and residents of the care facility. Elle is a person with her own opinions and resolve, not merely someone for younger survivors to escort.",
+      "details": "Her presence challenges the assumption that only the strongest crawlers can matter. She contributes to the group's resilience and becomes a memorable participant in the floor's dangers.",
+      "spoilerWarning": "Book 1 developments involving Elle and the Meadow Lark group."
+    },
+    {
+      "id": "lucia-mar",
+      "name": "Lucia Mar",
+      "aliases": "",
+      "role": "Antagonist · Crawler",
+      "description": "A crawler whose party's reputation and tactics make her a dangerous presence. Lucia embodies the possibility that human competitors may be more threatening than the dungeon's scripted monsters.",
+      "details": "Her choices contribute to the book's conflict between survival-minded calculation and Carl's unwillingness to treat every other person as prey. Keep notes on what she actually does rather than relying only on her reputation.",
+      "spoilerWarning": "Lucia's Book 1 scenes and the outcome of her party's actions."
+    },
+    {
+      "id": "prince-maestro",
+      "name": "Prince Maestro",
+      "aliases": "Maestro",
+      "role": "Antagonist · Entertainment host",
+      "description": "A powerful showman who turns the dungeon's violence into broadcast entertainment. Maestro views crawlers as participants in a production and uses spectacle to pressure them into performing for the audience.",
+      "details": "His influence shows how the crawl's media machinery can create danger beyond combat. Carl's confrontations with the show reveal a conflict over agency and the right to control how survivors are presented.",
+      "spoilerWarning": "Book 1 spoilers for Maestro's show and its effect on Carl's choices."
+    },
+    {
+      "id": "agatha",
+      "name": "Agatha",
+      "aliases": "",
+      "role": "Supporting · Crawler",
+      "description": "A resourceful crawler who survives by reading people and systems carefully. Agatha's connections to the dungeon's social side make her an important figure when the story expands beyond Carl and Donut's immediate party.",
+      "details": "This pack limits the entry to her first-volume presence. Readers can add later affiliations and history after reaching those books.",
+      "spoilerWarning": "Book 1 spoilers about Agatha's identity and intentions."
+    },
+    {
+      "id": "system-ai",
+      "name": "The System AI",
+      "aliases": "Dungeon AI, Dungeon System",
+      "role": "Dungeon system and broadcast voice",
+      "description": "The dungeon’s system voice announces rules, rewards, threats, and show updates to crawlers.",
+      "details": "Its announcements frame the crawl as both a lethal game and entertainment for an outside audience.",
+      "spoilerWarning": "Book 1 reveals the System AI’s unusually personal interest in Carl and its influence on the dungeon’s presentation."
+    },
+    {
+      "id": "king-rust",
+      "name": "King Rust",
+      "aliases": "",
+      "role": "Dungeon character",
+      "description": "A memorable dungeon figure whose presence connects the crawlers’ immediate survival to the setting’s larger, stranger cast.",
+      "details": "Book 1 introduces him among the named figures encountered as the dungeon opens up.",
+      "spoilerWarning": ""
+    },
+    {
+      "id": "li-jun",
+      "name": "Li Jun",
+      "aliases": "",
+      "role": "Crawler",
+      "description": "A crawler whose path intersects with Carl and Donut during the early dungeon floors.",
+      "details": "Li Jun and his companions widen the view beyond the central duo and the Meadow Lark group.",
+      "spoilerWarning": ""
+    },
+    {
+      "id": "zhang",
+      "name": "Zhang",
+      "aliases": "",
+      "role": "Crawler",
+      "description": "A crawler traveling with Li Jun, encountered as survivors navigate early-floor dangers.",
+      "details": "Their group’s situation becomes part of Carl’s choices about whether to intervene.",
+      "spoilerWarning": "Book 1 plot details about the group’s encounter are hidden."
+    },
+    {
+      "id": "li-na",
+      "name": "Li Na",
+      "aliases": "",
+      "role": "Crawler",
+      "description": "A member of Li Jun and Zhang’s group who is caught up in the pressures of the early floors.",
+      "details": "Her connection to the other two makes their brief strand easier to follow.",
+      "spoilerWarning": "Book 1 plot details about the group’s encounter are hidden."
+    },
+    {
+      "id": "mistress-tiatha",
+      "name": "Mistress Tiatha",
+      "aliases": "",
+      "role": "Meadow Lark guide",
+      "description": "A tutorial guide associated with the Meadow Lark residents who helps them understand dungeon rules and progression.",
+      "details": "She is part of the support network that helps a large group of vulnerable crawlers navigate the opening floors.",
+      "spoilerWarning": ""
+    },
+    {
+      "id": "lexis",
+      "name": "Lexis",
+      "aliases": "",
+      "role": "Crawler",
+      "description": "A named crawler who appears among the people navigating the opening dungeon floors.",
+      "details": "Included as a Book 1 reference point for the wider survivor cast.",
+      "spoilerWarning": ""
+    },
+    {
+      "id": "mukta",
+      "name": "Mukta",
+      "aliases": "",
+      "role": "Dungeon administrator",
+      "description": "A dungeon-side administrator involved in crawler scheduling and show arrangements.",
+      "details": "Her appearance shows how production staff can exert control over crawlers’ public-facing encounters.",
+      "spoilerWarning": "Book 1 reveals the circumstances of her intervention."
+    }
+  ]
+}

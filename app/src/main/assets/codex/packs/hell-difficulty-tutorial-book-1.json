@@ -1,0 +1,99 @@
+{
+  "format": "grimoire-character-pack",
+  "schemaVersion": 1,
+  "packId": "hell-difficulty-tutorial-1-core-v1",
+  "bookTitle": "Hell Difficulty Tutorial",
+  "authors": "Cerim",
+  "characters": [
+    {
+      "id": "nathaniel-gwyn",
+      "name": "Nathaniel Gwyn",
+      "aliases": "Nat",
+      "role": "Protagonist · Tutorial survivor",
+      "description": "A reserved, analytical young man pulled from an ordinary bus ride into a lethal tutorial. Nat reacts to danger by observing rules, testing limits, and making decisions quickly, often while keeping his emotional responses hidden.",
+      "details": "He becomes intensely interested in mana and deliberately builds around that strength. His strategic instincts help the group, but his bluntness and willingness to take risks create friction. Track the gap between the detached way he describes himself and the care shown in some of his choices.",
+      "spoilerWarning": "Later first-book events test Nat's priorities and change the cost of his approach to survival."
+    },
+    {
+      "id": "tess-hansen",
+      "name": "Tess Hansen",
+      "aliases": "Tess",
+      "role": "Supporting · Nat's longtime friend",
+      "description": "An old friend of Nat who is transported with the bus passengers. She is steady under pressure, notices when Nat is hurt, and can challenge his decisions with the familiarity of someone who knew him before the tutorial.",
+      "details": "Tess contributes practical judgment and develops her own ability rather than relying on Nat to solve every problem. Their shared history is present from the start, though its complications are revealed gradually.",
+      "spoilerWarning": "Their pre-tutorial history and changing trust receive more context later in the series."
+    },
+    {
+      "id": "sophie-martinez",
+      "name": "Sophie Martinez",
+      "aliases": "Sophie",
+      "role": "Supporting · Protector",
+      "description": "An athletic, guarded passenger who is fiercely protective of her younger sister. Sophie is alert to threats and capable in a crisis, but she has her own judgment and does not simply fall in behind Nat.",
+      "details": "Her wary connection with Nat and her responsibility for Isabella shape her choices as the survivors decide how to travel and who can be trusted.",
+      "spoilerWarning": "Later books expand the history behind Sophie's first impressions of Nat."
+    },
+    {
+      "id": "isabella-martinez",
+      "name": "Isabella Martinez",
+      "aliases": "Izzy",
+      "role": "Supporting · Young survivor",
+      "description": "Sophie's much younger sister, a frightened child suddenly surrounded by unfamiliar monsters and adults. Her safety is a constant concern for Sophie and an important test of how the group treats its most vulnerable members.",
+      "details": "Isabella is not a fighter. Her presence affects travel, shelter, and risk decisions even when she is away from the active scouting party.",
+      "spoilerWarning": "No major first-book character reveal. Later-series status is intentionally omitted."
+    },
+    {
+      "id": "hadwin-harper",
+      "name": "Hadwin Harper",
+      "aliases": "Hadwin",
+      "role": "Supporting · Organizer",
+      "description": "A calm, authoritative passenger who helps organize the first survivors and approaches danger with practical preparation. His competence makes him one of the adults others look to when the group needs a plan.",
+      "details": "Hadwin and Nat recognize each other's ability while remaining cautious around one another. He brings weapons experience, leadership, and a more openly cooperative approach to survival.",
+      "spoilerWarning": "Their alliance and the limits of Hadwin's authority develop after the first encounters."
+    },
+    {
+      "id": "lily-chen",
+      "name": "Lily Chen",
+      "aliases": "Lily",
+      "role": "Supporting · Healer",
+      "description": "A shy teenage survivor whose gentle manner contrasts with the violence around the group. Lily's healing ability makes her essential, while the effort of using it places a real burden on her.",
+      "details": "She forms part of the younger survivors' circle and shows a quiet concern for Nat. Her value to the group is not only mechanical. She reminds the fighters that recovery and care are also survival work.",
+      "spoilerWarning": "First-floor events put significant emotional and physical pressure on Lily."
+    },
+    {
+      "id": "kim-min-jae",
+      "name": "Kim Min-Jae",
+      "aliases": "Min-Jae",
+      "role": "Supporting · Young survivor",
+      "description": "A thin, bespectacled teenager who begins withdrawn and anxious. He is willing to train and works hard to become useful rather than expecting the stronger survivors to carry him.",
+      "details": "His mind-oriented ability gives the group another kind of tool, and his progress offers a quieter measure of how ordinary passengers adapt to the tutorial.",
+      "spoilerWarning": "His ability and later role develop beyond the opening chapters."
+    },
+    {
+      "id": "kevin",
+      "name": "Kevin",
+      "aliases": "",
+      "role": "Supporting · Young survivor",
+      "description": "An outgoing teenager who uses jokes and optimism to stay engaged with the group. He wants to be a hero and is eager to participate even when his combat experience is limited.",
+      "details": "Kevin's enthusiasm can be useful morale, though courage does not make him prepared for the tutorial's consequences. His place in the group gives Nat a chance to see how his choices affect other people.",
+      "spoilerWarning": "Book 1 contains major changes to Kevin's situation."
+    },
+    {
+      "id": "biscuit",
+      "name": "Biscuit",
+      "aliases": "",
+      "role": "Companion · Corgi",
+      "description": "A small corgi carried along with the bus passengers into the tutorial. Biscuit is a little piece of ordinary life in an increasingly dangerous setting and quickly becomes someone the survivors want to protect.",
+      "details": "Keep this entry simple and add your own notes about who is caring for Biscuit as the group changes.",
+      "spoilerWarning": "No future-book details included."
+    },
+    {
+      "id": "damon",
+      "name": "Damon",
+      "aliases": "",
+      "role": "Minor · Passenger",
+      "description": "A broad, athletic passenger who volunteers for an early scouting trip and says his countryside background will help. His pointed hostility toward Nat adds tension to a group that already has little reason to trust strangers.",
+      "details": "Damon's early behavior makes him a useful reminder that the tutorial's danger comes from group dynamics as well as monsters.",
+      "spoilerWarning": "His role becomes clearer as the survivors confront threats from within their own group."
+    }
+  ]
+}

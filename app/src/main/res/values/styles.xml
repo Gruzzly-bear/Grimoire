@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.Grimoire" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">#F5F2EC</item>
+        <item name="android:statusBarColor">#F5F2EC</item>
+        <item name="android:colorAccent">#514A40</item>
+    </style>
+</resources>

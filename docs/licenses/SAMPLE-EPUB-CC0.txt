@@ -1,0 +1,3 @@
+The original story and EPUB packaging in `app/src/main/assets/sample.epub` are dedicated to the public domain under the Creative Commons CC0 1.0 Universal dedication.
+
+To the extent possible under law, the author of this sample has waived all copyright and related or neighboring rights to the sample work. A copy of the CC0 1.0 deed is available at https://creativecommons.org/publicdomain/zero/1.0/.

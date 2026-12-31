@@ -1,0 +1,180 @@
+{
+  "format": "grimoire-character-pack",
+  "schemaVersion": 1,
+  "packId": "he-who-fights-with-monsters-book-1-core",
+  "bookTitle": "He Who Fights with Monsters",
+  "authors": "Shirtaloon",
+  "characters": [
+    {
+      "id": "jason-asano",
+      "name": "Jason Asano",
+      "aliases": "Jason",
+      "role": "Outworlder and adventurer",
+      "description": "An Australian office-supplies-store manager who wakes in a magical world with a game-like interface and no clear route home. Jason meets danger with curiosity, irreverent humor, and a stubborn belief that power should be used to help people.",
+      "details": "His afflictions, blood, and shadow-themed abilities can look frightening, creating a tension between his intentions and how strangers read him. Jason learns quickly, but his jokes and confidence can conceal fear, anger, and uncertainty about whether he belongs in this world.",
+      "spoilerWarning": ""
+    },
+    {
+      "id": "rufus-remore",
+      "name": "Rufus Remore",
+      "aliases": "Rufus",
+      "role": "Supporting · Adventurer and mentor",
+      "description": "An experienced adventurer who helps Jason survive his first encounters with Pallimustus. Rufus trains him in combat and aura control while setting standards that emphasize judgment and responsibility alongside strength.",
+      "details": "His disciplined style and direct feedback make him a useful counterweight to Jason's improvisation. Rufus is prepared to challenge Jason when a shortcut would make him dangerous to others.",
+      "spoilerWarning": "Book 1 tests Rufus's training, loyalties, and ability to protect his friends."
+    },
+    {
+      "id": "gary-xandier",
+      "name": "Gary Xandier",
+      "aliases": "Gary",
+      "role": "Supporting · Leonid adventurer",
+      "description": "A large lion-headed leonid with a warm manner and a craftsman's curiosity. Gary helps Jason understand the world and its monsters while making hard training feel less like a lecture.",
+      "details": "Humor and hospitality do not make him less formidable in a fight. He is one of the people who makes Jason's new life feel like a community rather than a sequence of quests.",
+      "spoilerWarning": "Late Book 1 events put Gary and his closest companions in serious danger."
+    },
+    {
+      "id": "farrah-hurin",
+      "name": "Farrah Hurin",
+      "aliases": "Farrah",
+      "role": "Supporting · Mage and adventurer",
+      "description": "A powerful mage who teaches Jason to pay attention to aura and magical intent. Farrah is confident, sharp, and capable of turning destructive elemental magic into a controlled tool.",
+      "details": "She is part of the group that trains and protects Jason, and her confidence comes from experience rather than simple bravado. Her relationship with Rufus and Gary makes the team's history visible to Jason.",
+      "spoilerWarning": "Major end-of-book spoilers about the expedition and Farrah's fate."
+    },
+    {
+      "id": "anisa",
+      "name": "Anisa",
+      "aliases": "",
+      "role": "Supporting · Priestess and adventurer",
+      "description": "An elven priestess caught with other captives in a dangerous early encounter. Anisa is a capable combatant and healer whose actions show that support roles can be decisive under pressure.",
+      "details": "Her first meeting with Jason happens in a situation where quick assumptions can get people killed. The group must judge one another's intentions while escaping a hostile force.",
+      "spoilerWarning": "Book 1 contains spoilers about the captive group's escape and the danger that follows."
+    },
+    {
+      "id": "humphrey-geller",
+      "name": "Humphrey Geller",
+      "aliases": "Humphrey",
+      "role": "Supporting · Adventurer",
+      "description": "A young adventurer Jason meets in Greenstone. Humphrey has a strong family and social position, but his growth depends on becoming more decisive and taking responsibility for what he can do.",
+      "details": "Training and field assessments push him to confront hesitation. His friendship with Jason develops through shared work, not merely through status or family connections.",
+      "spoilerWarning": "No later-volume development included."
+    },
+    {
+      "id": "clive-standish",
+      "name": "Clive Standish",
+      "aliases": "Clive",
+      "role": "Supporting · Magic Society researcher",
+      "description": "A curious Magic Society adjunct who brings research habits and specialist knowledge to Jason's circle. Clive is interested in how magic works and is willing to investigate strange events rather than accepting the first explanation.",
+      "details": "His partnership with Jason combines field experience with careful analysis. The recurring joke around Clive's wife is a running gag, not a guide to his actual marriage.",
+      "spoilerWarning": "Book 1 reveals more of Clive's involvement in investigations around Greenstone."
+    },
+    {
+      "id": "sophie-wexler",
+      "name": "Sophie Wexler",
+      "aliases": "The Nightingale",
+      "role": "Supporting · Celestine and thief",
+      "description": "A fast, guarded celestine caught between criminal pressure and institutions that want to control her. Sophie is capable of protecting herself, but her freedom is limited by the people who believe they own her choices.",
+      "details": "Jason's pursuit of the truth about her robberies turns into a larger question about coercion, safety, and who has the right to decide what happens to her. Sophie is resourceful without being invulnerable.",
+      "spoilerWarning": "Sophie’s plans and the political arrangement around her are Book 1 spoilers."
+    },
+    {
+      "id": "cassandra-mercer",
+      "name": "Cassandra Mercer",
+      "aliases": "",
+      "role": "Supporting · Adventurer",
+      "description": "An adventurer Jason becomes close to in Greenstone. Cassandra has her own family pressures and professional identity, and she treats Jason as a person rather than just a strange outworlder with unusual powers.",
+      "details": "Her relationship with Jason develops amid the ordinary parts of city life as well as danger. The Mercer family brings social influence and conflict into their personal connection.",
+      "spoilerWarning": "Book 1 includes relationship and family-conspiracy spoilers."
+    },
+    {
+      "id": "elspeth-arella",
+      "name": "Elspeth Arella",
+      "aliases": "",
+      "role": "Supporting · Adventure Society director",
+      "description": "The director of the Greenstone Adventure Society branch. Elspeth works within a political institution where decisions about individual adventurers are connected to power, pressure, and public risk.",
+      "details": "She can be helpful and strategic at the same time. Jason's questions about Sophie's case make her priorities and the institution's responsibilities harder to ignore.",
+      "spoilerWarning": "Her role in the negotiations surrounding Sophie is a Book 1 spoiler."
+    },
+    {
+      "id": "jory-tillman",
+      "name": "Jory Tillman",
+      "aliases": "Jory",
+      "role": "Supporting · Clinic owner",
+      "description": "A healer and clinic owner Jason befriends in Greenstone. Jory's clinic serves people who do not have the wealth or influence to solve every problem through elite adventurers.",
+      "details": "The clinic gives Jason a practical way to invest in a community. Jory's work reflects a kind of heroism based on access to care and steady service.",
+      "spoilerWarning": "No later-volume development included."
+    },
+    {
+      "id": "thadwick-mercer",
+      "name": "Thadwick Mercer",
+      "aliases": "",
+      "role": "Antagonist · Mercer family member",
+      "description": "Cassandra's entitled brother, whose influence and business interests bring Jason into conflict with a scheme to take land from its owners. Thadwick expects people around him to make room for his plans.",
+      "details": "His role connects private family tension with Greenstone's power structures. Jason must decide how to oppose him without turning a solvable political problem into an uncontrolled fight.",
+      "spoilerWarning": "Book 1 spoilers about the land fraud and Thadwick's confrontation with Jason."
+    },
+    {
+      "id": "thalia-mercer",
+      "name": "Thalia Mercer",
+      "aliases": "",
+      "role": "Supporting · Mercer family matriarch",
+      "description": "A member of Greenstone's influential Mercer family and Cassandra's mother. Thalia has the standing and judgment to influence how Jason's conflict with the family can be resolved.",
+      "details": "Her conversations with Jason are negotiations between people who understand that public reputation and private interests both matter. She is not reducible to Thadwick's choices.",
+      "spoilerWarning": "Book 1 spoilers about the Mercer family's response to Thadwick's scheme."
+    },
+    {
+      "id": "vincent-trenslow",
+      "name": "Vincent Trenslow",
+      "aliases": "Vincent",
+      "role": "Supporting · Adventure Society official",
+      "description": "An honest Adventure Society official who assesses Jason and helps him understand how the organization works. Vincent's procedural knowledge makes him useful when a legal agreement matters as much as a sword.",
+      "details": "He can be principled while still operating inside a large institution. Jason's work with Vincent shows how administrative rules can be used to protect someone when the system is otherwise being turned against them.",
+      "spoilerWarning": "Book 1 spoilers about Vincent and Sophie's custody arrangement."
+    },
+    {
+      "id": "emir-bahadir",
+      "name": "Emir Bahadir",
+      "aliases": "Emir",
+      "role": "Supporting · Gold-rank adventurer",
+      "description": "A powerful adventurer with a cloud palace and a taste for rare magical discoveries. Emir has enough status to gather people and resources quickly, but his priorities extend beyond the immediate needs of Jason's group.",
+      "details": "He offers help while keeping his own long-term plans in view. Jason benefits from the connection but remains an independent actor rather than becoming Emir's subordinate.",
+      "spoilerWarning": "Late Book 1 reveals the human cost of Emir's expedition and his next proposal to Jason."
+    },
+    {
+      "id": "danielle-geller",
+      "name": "Danielle Geller",
+      "aliases": "",
+      "role": "Supporting · Silver-rank adventurer",
+      "description": "Humphrey's mother and an accomplished adventurer. Danielle's position and experience give Humphrey both support and expectations as he tries to become more decisive.",
+      "details": "Her family connection is part of Greenstone's social landscape, though her own career and judgment matter independently of Humphrey. Track the Geller family as a set of relationships rather than treating them as one political unit.",
+      "spoilerWarning": "No later-volume development included."
+    },
+    {
+      "id": "belinda",
+      "name": "Belinda",
+      "aliases": "",
+      "role": "Supporting · Sophie's friend",
+      "description": "A friend of Sophie Wexler whose safety is connected to the coercive arrangements surrounding Sophie. She provides a personal stake in the question of whether Jason can help Sophie gain control of her own future.",
+      "details": "Belinda is kept away from the center of the action for much of the book, but she matters to Sophie's decisions. This entry avoids details beyond her first-volume role.",
+      "spoilerWarning": "Book 1 spoilers about where Belinda is sheltered and why."
+    },
+    {
+      "id": "colin",
+      "name": "Colin",
+      "aliases": "",
+      "role": "Companion · Sanguine horror familiar",
+      "description": "A strange familiar Jason summons from the dangerous magic he encounters. Colin is an unsettling reminder that Jason's power can create companions and tools that look like monsters to everyone else.",
+      "details": "Jason's relationship with Colin is shaped by the rules and limitations of summoning. Colin's existence also reflects the unusual way Jason's afflictions turn threatening forces into something he can use.",
+      "spoilerWarning": "Colin's creation and first appearance are Book 1 spoilers."
+    },
+    {
+      "id": "landemere-vane",
+      "name": "Landemere Vane",
+      "aliases": "Lord Vane",
+      "role": "Noble and landowner",
+      "description": "A powerful local noble whose estate and influence bring Jason into contact with the political and social structure of his new world.",
+      "details": "The Vane household is among Jason’s earliest points of contact after arriving in the magical world.",
+      "spoilerWarning": "Book 1 details involving the Vane household are hidden."
+    }
+  ]
+}

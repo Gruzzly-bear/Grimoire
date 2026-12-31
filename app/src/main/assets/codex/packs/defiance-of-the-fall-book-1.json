@@ -1,0 +1,18 @@
+{
+  "format": "grimoire-character-pack",
+  "schemaVersion": 1,
+  "packId": "defiance-of-the-fall-book-1-core",
+  "bookTitle": "Defiance of the Fall",
+  "authors": "J.F. Brink, TheFirstDefier",
+  "characters": [
+    {
+      "id": "zac-atwood",
+      "name": "Zac Atwood",
+      "aliases": "Zac",
+      "role": "Survivor",
+      "description": "Caught alone in a wilderness transformed by monsters and magic, Zac has to survive and search for his family.",
+      "details": "Starter entry based on the first book’s premise. Add your own notes as you read.",
+      "spoilerWarning": ""
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "format": "grimoire-character-pack",
+  "schemaVersion": 1,
+  "packId": "the-primal-hunter-book-1-core",
+  "bookTitle": "The Primal Hunter",
+  "authors": "Zogarth",
+  "characters": [
+    {
+      "id": "jake",
+      "name": "Jake",
+      "aliases": "",
+      "role": "Hunter",
+      "description": "An office worker who finds that a dangerous new world suits his instincts better than his old routine.",
+      "details": "Starter entry based on the first volume’s premise. Add your own notes as you read.",
+      "spoilerWarning": ""
+    }
+  ]
+}

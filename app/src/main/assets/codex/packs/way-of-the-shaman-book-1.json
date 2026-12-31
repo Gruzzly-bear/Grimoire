@@ -1,0 +1,99 @@
+{
+  "format": "grimoire-character-pack",
+  "schemaVersion": 1,
+  "packId": "way-of-the-shaman-survival-quest-v1",
+  "bookTitle": "The Way of the Shaman: Survival Quest",
+  "authors": "Vasily Mahanenko",
+  "characters": [
+    {
+      "id": "mahan",
+      "name": "Mahan",
+      "aliases": "Daniel Mahan",
+      "role": "Protagonist · Prisoner and Shaman",
+      "description": "A technically minded man sentenced to serve time inside the full-sensation virtual world of Barliona. He approaches the game as a system to test, looking for overlooked rules and workable trades while trying to earn a route out of prison.",
+      "details": "Mahan begins as a miner and learns that crafting, social standing, and combat all matter in a place where a mistake can cost skills. His resourcefulness is paired with pride and a deep dislike of losing hard-won progress. The Shaman path grows from improvised rituals and experimentation rather than a ready-made build.",
+      "spoilerWarning": "By the end of Book 1 Mahan's class and role in the mine have changed substantially."
+    },
+    {
+      "id": "kart",
+      "name": "Kart",
+      "aliases": "Kartalonius",
+      "role": "Supporting · Prisoner and trader",
+      "description": "An experienced prisoner who becomes one of Mahan's first dependable allies in Pryke. Kart knows how the mine's social rules work and helps Mahan understand the difference between surviving a shift and building a useful position.",
+      "details": "A court-assigned Informant profession leaves him with an awkward route to advancement. He adapts by building other skills and looking for a trade. His loyalty is practical and costly, which gives Mahan a reason to repay him rather than treating the friendship as a simple game benefit.",
+      "spoilerWarning": "Book 1 includes a turning point in Kart's mine situation and Mahan's response to it."
+    },
+    {
+      "id": "rine",
+      "name": "Rine",
+      "aliases": "",
+      "role": "Supporting · Dwarf trader",
+      "description": "A dwarf merchant who buys ore and sells the knowledge, tools, and recipes that let prisoners make progress. Rine treats every deal as a negotiation and is not especially generous with his prices.",
+      "details": "Mahan learns that earning Rine's respect can be as useful as having enough coin. Rine's small personal habits and family attachments give the mine's economy a human scale.",
+      "spoilerWarning": "No later-volume information included."
+    },
+    {
+      "id": "orc-governor",
+      "name": "The Orc Governor",
+      "aliases": "Governor of Pryke",
+      "role": "Supporting · Mine authority",
+      "description": "The quiet, disciplined authority responsible for Pryke. He enforces the mine's rules consistently, including when Mahan's choices bring consequences, and he notices skill and effort even among prisoners.",
+      "details": "His restraint makes him difficult to read. Mahan's view of him shifts as the governor applies the law to conflicts between prisoners and to the work that keeps the mine running.",
+      "spoilerWarning": "A late Book 1 reveal adds context to his position and abilities."
+    },
+    {
+      "id": "bat",
+      "name": "Bat",
+      "aliases": "",
+      "role": "Antagonist · Gang leader",
+      "description": "A smiling, predatory prisoner who leads a powerful gang in Pryke. Bat treats weaker people as opportunities and uses the mine's violence and advancement rules to keep his group in control.",
+      "details": "His conflict with Mahan begins as a question of personal safety and becomes a test of whether Mahan will answer cruelty with calculated violence. Bat's followers do not all share the same commitment to him.",
+      "spoilerWarning": "Book 1 shows the direct consequences of Mahan's retaliation against Bat's group."
+    },
+    {
+      "id": "sakas",
+      "name": "Sakas",
+      "aliases": "",
+      "role": "Supporting · Orc woodcarver",
+      "description": "A skilled woodcarver who works with Mahan and becomes a trusted companion. Sakas contributes craft knowledge and steady help to the practical projects that make prison life more manageable.",
+      "details": "A mine assignment forces Mahan to decide whether to let a friend face a dangerous task alone. That choice becomes one of the clearest measures of how far his concern for other people can reach.",
+      "spoilerWarning": "The Dolma assignment and Mahan's decision are major Book 1 spoilers."
+    },
+    {
+      "id": "alt",
+      "name": "Alt",
+      "aliases": "Altarionus",
+      "role": "Supporting · Artist",
+      "description": "A prisoner whose artistic ability gives Mahan a collaborator for design and crafting. Alt's skill helps turn Mahan's ideas into objects with a social and practical value in the mine.",
+      "details": "He is part of the group of prisoners whose talents extend beyond mining or fighting. Track his contribution when the mine's economy and relationships shift.",
+      "spoilerWarning": "No later-volume information included."
+    },
+    {
+      "id": "eric",
+      "name": "Eric",
+      "aliases": "",
+      "role": "Supporting · Dungeon tank",
+      "description": "A veteran dwarf fighter Mahan meets on the Dolma expedition. Eric understands dungeon roles and brings the patience and durability the party needs while learning an unfamiliar mine together.",
+      "details": "He hopes to form a lasting group and sees the expedition as a chance to prove what a coordinated party can do. Mahan's flexible approach both helps and complicates Eric's plans.",
+      "spoilerWarning": "Dolma expedition spoilers."
+    },
+    {
+      "id": "clutzer",
+      "name": "Clutzer",
+      "aliases": "",
+      "role": "Supporting · Rogue",
+      "description": "A rogue and member of the Dolma party, known for looking for hidden opportunities and speaking in a strong, informal style. His way of reading a dungeon is different from Mahan's crafting-first mindset.",
+      "details": "Clutzer contributes scouting and tactical ideas when the party meets dangerous creatures. His proposals can be effective while still carrying risk for everyone involved.",
+      "spoilerWarning": "Dolma expedition spoilers."
+    },
+    {
+      "id": "marina",
+      "name": "Marina",
+      "aliases": "",
+      "role": "Supporting · Bet and catalyst",
+      "description": "A clever woman whose challenge to Mahan sets the chain of events leading to his sentence in Barliona. The initial wager is personal, but its consequences quickly grow far beyond the two people involved.",
+      "details": "Mahan's memories of Marina and the real-world events around the bet are incomplete from inside the game. Her part in his story stays emotionally complicated rather than resolving into a simple villain or love interest.",
+      "spoilerWarning": "Book 1 ending reveals new information about Marina's choices before Mahan entered the game."
+    }
+  ]
+}

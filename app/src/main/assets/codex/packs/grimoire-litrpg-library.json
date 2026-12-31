@@ -1,0 +1,1802 @@
+{
+  "format": "grimoire-character-pack-library",
+  "schemaVersion": 1,
+  "packId": "grimoire-litrpg-core-library-v1",
+  "books": [
+    {
+      "packId": "sylver-seeker-1-core-v1",
+      "bookTitle": "Sylver Seeker",
+      "authors": "Kennit Kenway",
+      "characters": [
+        {
+          "id": "sylver-sezari",
+          "name": "Sylver Sezari",
+          "aliases": "Sylver",
+          "role": "Protagonist · Arch-necromancer reborn",
+          "description": "An ancient necromancer unexpectedly returns to life in a world whose magic now follows rules he does not recognize. Sylver meets the new era with dry humor, careful observation, and a practical willingness to use whatever works.",
+          "details": "His former knowledge is formidable, yet his new body and the unfamiliar system limit what he can do. He is curious about how the world changed and whether anyone from his old life remains. His stated pragmatism is repeatedly tested by the people he chooses to protect.",
+          "spoilerWarning": "Book 1 reveals that Sylver's return is tied to another person's life and gives him a personal debt he intends to repay."
+        },
+        {
+          "id": "ciege",
+          "name": "Ciege",
+          "aliases": "",
+          "role": "Supporting · Blacksmith",
+          "description": "A young blacksmith whose body becomes the vessel for Sylver's unexpected return. Ciege's interrupted life and the people he left behind give Sylver a personal responsibility that is more difficult than simply learning the new system.",
+          "details": "Ciege's history, craft, and relationships matter to Sylver's choices. Their situation raises questions about identity and consent, especially as Sylver uses the body to navigate the world and later works to restore what was taken.",
+          "spoilerWarning": "Book 1 spoilers about Sylver's possession of Ciege's body and their later confrontation with the consequences."
+        },
+        {
+          "id": "lola-aeyra",
+          "name": "Lola Aeyra",
+          "aliases": "Lola",
+          "role": "Supporting · Enchanter and ally",
+          "description": "A capable enchanter who recognizes that Sylver's identity and magical skill do not match his apparent level. She can contribute expertise while remaining willing to question what he is asking her to do.",
+          "details": "Lola is one of the people who reconnects Sylver to the changed world. Her work and choices are her own, and Sylver's requests put real demands on her knowledge and trust.",
+          "spoilerWarning": "Major Book 1 spoilers about Lola's fate and Sylver's attempt to bring her back."
+        },
+        {
+          "id": "yeva",
+          "name": "Yeva",
+          "aliases": "",
+          "role": "Supporting · Ciege's wife",
+          "description": "Ciege's wife, whose relationship with him gives Sylver's borrowed life stakes beyond the body itself. Yeva has endured a dangerous and isolating situation and must decide how to respond when the person she loves returns changed.",
+          "details": "Her feelings and choices are not a reward for Sylver's magic. The story treats her as a person who has to process loss, fear, and an impossible reunion in her own time.",
+          "spoilerWarning": "Book 1 spoilers about Yeva, Ciege, and Sylver's return."
+        },
+        {
+          "id": "the-regressor",
+          "name": "The Regressor",
+          "aliases": "The time-looping mage",
+          "role": "Antagonist · Returning rival",
+          "description": "A powerful figure whose repeated attempts to change events bring him into conflict with Sylver and his old companions. His goal may sound world-saving, but the people he is willing to sacrifice do not accept his methods.",
+          "details": "The opening conflict establishes Sylver's values through opposition. Sylver does not consider a grand cause sufficient justification for killing the people closest to him.",
+          "spoilerWarning": "Book 1 opening spoilers about the conflict between Sylver and the Regressor."
+        }
+      ]
+    },
+    {
+      "packId": "dungeon-crawler-carl-book-1-core",
+      "bookTitle": "Dungeon Crawler Carl",
+      "authors": "Matt Dinniman",
+      "characters": [
+        {
+          "id": "carl",
+          "name": "Carl",
+          "aliases": "",
+          "role": "Crawler",
+          "description": "A former Coast Guard technician who enters the World Dungeon in borrowed clothes while trying to keep Princess Donut alive. Carl is inventive, stubborn, and quick with a plan, but the dungeon keeps forcing him to weigh immediate survival against the people around him.",
+          "details": "He distrusts the show's incentives and resists treating other crawlers as disposable. His humor is often a pressure valve, while anger at the system can spill onto people who are also trapped inside it. Track how he uses the environment, exploits system rules, and decides which risks are worth taking.",
+          "spoilerWarning": ""
+        },
+        {
+          "id": "princess-donut",
+          "name": "Princess Donut",
+          "aliases": "Donut",
+          "role": "Cat and crawler",
+          "description": "A pampered show cat who becomes a talking crawler after the dungeon begins. Donut is theatrical, proud, and exceptionally confident in her own importance, but her attachment to Carl is real and increasingly reciprocal.",
+          "details": "Her high charisma and performance instincts affect how monsters and the dungeon's audience respond to her. Donut's social skills and appetite for familiar television give her ways to influence events that have little to do with brute force.",
+          "spoilerWarning": ""
+        },
+        {
+          "id": "mordecai",
+          "name": "Mordecai",
+          "aliases": "",
+          "role": "Guide · Tutorial Guild Master",
+          "description": "An alien dungeon guide who explains the crawl's rules, class choices, and immediate survival problems to Carl and Donut. Mordecai has seen the dungeon from the inside and treats practical preparation as a matter of life and death.",
+          "details": "His dry, sometimes weary manner hides deep experience with the system. He helps the pair navigate choices while having his own interests and limits. The relationship is built on useful guidance rather than unquestioning trust.",
+          "spoilerWarning": "Book 1 reveals more about Mordecai's history in the crawl and why his freedom matters."
+        },
+        {
+          "id": "mongo",
+          "name": "Mongo",
+          "aliases": "",
+          "role": "Companion · Velociraptor",
+          "description": "A dangerous dinosaur companion whose early behavior is all teeth and aggression. Training, patience, and the dungeon's strange pet rules gradually turn Mongo into a chaotic member of Carl and Donut's party.",
+          "details": "Mongo's animal instincts remain important even as he becomes more capable. His relationship with Donut gives the cat another responsibility beyond surviving the next encounter.",
+          "spoilerWarning": "Mongo's acquisition and early bonding moments are Book 1 spoilers."
+        },
+        {
+          "id": "zev",
+          "name": "Zev",
+          "aliases": "",
+          "role": "Supporting · Kua-tin liaison",
+          "description": "A small alien liaison assigned to help crawlers interface with the dungeon's operators. Zev is constrained by the role she has been given, but her conversations with Carl and Donut reveal sympathy and personal vulnerability.",
+          "details": "Carl's anger at the system sometimes lands on Zev, even though she did not create the rules. Donut's interest in television gives Zev a route to connect with them beyond official explanations.",
+          "spoilerWarning": "Zev's position and the pressure on her family become clearer during Book 1."
+        },
+        {
+          "id": "odette",
+          "name": "Odette",
+          "aliases": "",
+          "role": "Supporting · Dungeon broadcaster",
+          "description": "A former crawler turned media host who understands both the dungeon's violence and the audience watching it. Odette can offer information and opportunity, though every public interaction is also shaped by entertainment and leverage.",
+          "details": "Her experience makes her advice valuable, but Carl has reason to question what is being staged and what is sincere. She helps frame the crawl as a broadcast industry as well as a survival contest.",
+          "spoilerWarning": "Book 1 introduces the terms of Odette's deal with the dungeon."
+        },
+        {
+          "id": "hekla",
+          "name": "Hekla",
+          "aliases": "",
+          "role": "Supporting · Crawler and party leader",
+          "description": "A capable crawler from Iceland who leads an all-women party. Hekla is practical and tactically alert, with priorities that do not always align with Carl's sense of fairness.",
+          "details": "Her party provides a comparison for how other survivors adapt to the dungeon. Hekla's choices are shaped by pressure and calculation, which makes her neither an easy villain nor a simple ally.",
+          "spoilerWarning": "Later Book 1 reveals important context about Hekla's early losses."
+        },
+        {
+          "id": "imani",
+          "name": "Imani",
+          "aliases": "",
+          "role": "Supporting · Meadow Lark survivor",
+          "description": "A nurse among the people connected to Meadow Lark, an elder-care home whose residents and staff are caught in the dungeon. Imani brings care work and responsibility into a story where combat ability can dominate attention.",
+          "details": "The Meadow Lark group broadens the story's view of survival beyond the main duo. Their vulnerability makes the dungeon's choices more personal and raises the stakes for crawlers who might otherwise focus only on themselves.",
+          "spoilerWarning": "Book 1 developments involving Meadow Lark are protected here."
+        },
+        {
+          "id": "frank-q",
+          "name": "Frank Q",
+          "aliases": "",
+          "role": "Antagonist · Crawler",
+          "description": "A crawler who presents himself as an authority figure while hunting weaker survivors for their equipment and progress. His approach treats other people as resources within the game's incentive structure.",
+          "details": "Frank and Maggie My create a sharp contrast with Carl, who is also learning to use violence but remains troubled by what the system rewards. Their actions force him to decide what kind of crawler he is willing to become.",
+          "spoilerWarning": "Major Book 1 spoilers about Frank and Maggie's history and actions."
+        },
+        {
+          "id": "maggie-my",
+          "name": "Maggie My",
+          "aliases": "",
+          "role": "Antagonist · Crawler",
+          "description": "Frank Q's partner in a predatory crawler team. Together they exploit the trust people place in apparent helpers, making their presence dangerous even before a fight begins.",
+          "details": "Maggie is more complicated than the first impression she gives. The story uses her choices to ask how fear and survival pressure can be used to excuse harm.",
+          "spoilerWarning": "Major Book 1 spoilers about Maggie's family and decisions."
+        },
+        {
+          "id": "beatrice",
+          "name": "Beatrice",
+          "aliases": "Bea; Miss Beatrice",
+          "role": "Supporting · Carl's former partner",
+          "description": "Carl's ex-girlfriend and the person whose prize cat is Princess Donut. Bea is absent from the dungeon's action, but her choices and shared history with Carl shape the emotional starting point for his partnership with Donut.",
+          "details": "The early setup can make Bea seem like a simple source of resentment. Carl's memories and reactions gradually show that their relationship was more complicated than a clean breakup, and his anger is not the only feeling he carries.",
+          "spoilerWarning": "Book 1 revelations about Bea's recent actions and Carl's relationship with her."
+        },
+        {
+          "id": "yvette",
+          "name": "Yvette",
+          "aliases": "",
+          "role": "Supporting · Crawler child",
+          "description": "The teenage daughter of Frank Q and Maggie My. Yvette becomes caught in the consequences of her parents' predatory approach to the dungeon and is used by them to support a false account of their actions.",
+          "details": "Carl's response to Yvette is one of the clearest tests of what he will do when helping someone may put him and Donut in danger. Her story adds moral weight to the conflict with Frank and Maggie.",
+          "spoilerWarning": "Major Book 1 spoilers about Yvette's fate and her parents' actions."
+        },
+        {
+          "id": "brandon-andrews",
+          "name": "Brandon Andrews",
+          "aliases": "Brandon",
+          "role": "Supporting · Meadow Lark survivor",
+          "description": "A survivor connected to the Meadow Lark assisted-living community. Brandon and the others represent people whose lives were thrown into the dungeon with little preparation or combat experience.",
+          "details": "He is part of the larger human ensemble that Carl encounters. Their group puts practical care, coordination, and protecting less capable people alongside the dungeon's usual focus on leveling and loot.",
+          "spoilerWarning": "Book 1 spoilers about the Meadow Lark survivors and their floor transition."
+        },
+        {
+          "id": "chris-andrews",
+          "name": "Chris Andrews",
+          "aliases": "Chris",
+          "role": "Supporting · Meadow Lark survivor",
+          "description": "A member of the Meadow Lark group and Brandon's brother. Chris faces the same sudden shift from ordinary life to a televised survival contest, but brings his own reactions and judgment to the group.",
+          "details": "His family bond with Brandon gives the Meadow Lark party an anchor as they work together. The group is a reminder that being a survivor does not automatically make someone a willing adventurer.",
+          "spoilerWarning": "Book 1 spoilers about the Meadow Lark party's losses and survival."
+        },
+        {
+          "id": "elle-mcgibbons",
+          "name": "Elle McGibbons",
+          "aliases": "Elle; Mrs. McGibbons",
+          "role": "Supporting · Meadow Lark resident",
+          "description": "An older Meadow Lark resident who enters the dungeon with the staff and residents of the care facility. Elle is a person with her own opinions and resolve, not merely someone for younger survivors to escort.",
+          "details": "Her presence challenges the assumption that only the strongest crawlers can matter. She contributes to the group's resilience and becomes a memorable participant in the floor's dangers.",
+          "spoilerWarning": "Book 1 developments involving Elle and the Meadow Lark group."
+        },
+        {
+          "id": "lucia-mar",
+          "name": "Lucia Mar",
+          "aliases": "",
+          "role": "Antagonist · Crawler",
+          "description": "A crawler whose party's reputation and tactics make her a dangerous presence. Lucia embodies the possibility that human competitors may be more threatening than the dungeon's scripted monsters.",
+          "details": "Her choices contribute to the book's conflict between survival-minded calculation and Carl's unwillingness to treat every other person as prey. Keep notes on what she actually does rather than relying only on her reputation.",
+          "spoilerWarning": "Lucia's Book 1 scenes and the outcome of her party's actions."
+        },
+        {
+          "id": "prince-maestro",
+          "name": "Prince Maestro",
+          "aliases": "Maestro",
+          "role": "Antagonist · Entertainment host",
+          "description": "A powerful showman who turns the dungeon's violence into broadcast entertainment. Maestro views crawlers as participants in a production and uses spectacle to pressure them into performing for the audience.",
+          "details": "His influence shows how the crawl's media machinery can create danger beyond combat. Carl's confrontations with the show reveal a conflict over agency and the right to control how survivors are presented.",
+          "spoilerWarning": "Book 1 spoilers for Maestro's show and its effect on Carl's choices."
+        },
+        {
+          "id": "agatha",
+          "name": "Agatha",
+          "aliases": "",
+          "role": "Supporting · Crawler",
+          "description": "A resourceful crawler who survives by reading people and systems carefully. Agatha's connections to the dungeon's social side make her an important figure when the story expands beyond Carl and Donut's immediate party.",
+          "details": "This pack limits the entry to her first-volume presence. Readers can add later affiliations and history after reaching those books.",
+          "spoilerWarning": "Book 1 spoilers about Agatha's identity and intentions."
+        },
+        {
+          "id": "system-ai",
+          "name": "The System AI",
+          "aliases": "Dungeon AI, Dungeon System",
+          "role": "Dungeon system and broadcast voice",
+          "description": "The dungeon’s system voice announces rules, rewards, threats, and show updates to crawlers.",
+          "details": "Its announcements frame the crawl as both a lethal game and entertainment for an outside audience.",
+          "spoilerWarning": "Book 1 reveals the System AI’s unusually personal interest in Carl and its influence on the dungeon’s presentation."
+        },
+        {
+          "id": "king-rust",
+          "name": "King Rust",
+          "aliases": "",
+          "role": "Dungeon character",
+          "description": "A memorable dungeon figure whose presence connects the crawlers’ immediate survival to the setting’s larger, stranger cast.",
+          "details": "Book 1 introduces him among the named figures encountered as the dungeon opens up.",
+          "spoilerWarning": ""
+        },
+        {
+          "id": "li-jun",
+          "name": "Li Jun",
+          "aliases": "",
+          "role": "Crawler",
+          "description": "A crawler whose path intersects with Carl and Donut during the early dungeon floors.",
+          "details": "Li Jun and his companions widen the view beyond the central duo and the Meadow Lark group.",
+          "spoilerWarning": ""
+        },
+        {
+          "id": "zhang",
+          "name": "Zhang",
+          "aliases": "",
+          "role": "Crawler",
+          "description": "A crawler traveling with Li Jun, encountered as survivors navigate early-floor dangers.",
+          "details": "Their group’s situation becomes part of Carl’s choices about whether to intervene.",
+          "spoilerWarning": "Book 1 plot details about the group’s encounter are hidden."
+        },
+        {
+          "id": "li-na",
+          "name": "Li Na",
+          "aliases": "",
+          "role": "Crawler",
+          "description": "A member of Li Jun and Zhang’s group who is caught up in the pressures of the early floors.",
+          "details": "Her connection to the other two makes their brief strand easier to follow.",
+          "spoilerWarning": "Book 1 plot details about the group’s encounter are hidden."
+        },
+        {
+          "id": "mistress-tiatha",
+          "name": "Mistress Tiatha",
+          "aliases": "",
+          "role": "Meadow Lark guide",
+          "description": "A tutorial guide associated with the Meadow Lark residents who helps them understand dungeon rules and progression.",
+          "details": "She is part of the support network that helps a large group of vulnerable crawlers navigate the opening floors.",
+          "spoilerWarning": ""
+        },
+        {
+          "id": "lexis",
+          "name": "Lexis",
+          "aliases": "",
+          "role": "Crawler",
+          "description": "A named crawler who appears among the people navigating the opening dungeon floors.",
+          "details": "Included as a Book 1 reference point for the wider survivor cast.",
+          "spoilerWarning": ""
+        },
+        {
+          "id": "mukta",
+          "name": "Mukta",
+          "aliases": "",
+          "role": "Dungeon administrator",
+          "description": "A dungeon-side administrator involved in crawler scheduling and show arrangements.",
+          "details": "Her appearance shows how production staff can exert control over crawlers’ public-facing encounters.",
+          "spoilerWarning": "Book 1 reveals the circumstances of her intervention."
+        }
+      ]
+    },
+    {
+      "packId": "he-who-fights-with-monsters-book-1-core",
+      "bookTitle": "He Who Fights with Monsters",
+      "authors": "Shirtaloon",
+      "characters": [
+        {
+          "id": "jason-asano",
+          "name": "Jason Asano",
+          "aliases": "Jason",
+          "role": "Outworlder and adventurer",
+          "description": "An Australian office-supplies-store manager who wakes in a magical world with a game-like interface and no clear route home. Jason meets danger with curiosity, irreverent humor, and a stubborn belief that power should be used to help people.",
+          "details": "His afflictions, blood, and shadow-themed abilities can look frightening, creating a tension between his intentions and how strangers read him. Jason learns quickly, but his jokes and confidence can conceal fear, anger, and uncertainty about whether he belongs in this world.",
+          "spoilerWarning": ""
+        },
+        {
+          "id": "rufus-remore",
+          "name": "Rufus Remore",
+          "aliases": "Rufus",
+          "role": "Supporting · Adventurer and mentor",
+          "description": "An experienced adventurer who helps Jason survive his first encounters with Pallimustus. Rufus trains him in combat and aura control while setting standards that emphasize judgment and responsibility alongside strength.",
+          "details": "His disciplined style and direct feedback make him a useful counterweight to Jason's improvisation. Rufus is prepared to challenge Jason when a shortcut would make him dangerous to others.",
+          "spoilerWarning": "Book 1 tests Rufus's training, loyalties, and ability to protect his friends."
+        },
+        {
+          "id": "gary-xandier",
+          "name": "Gary Xandier",
+          "aliases": "Gary",
+          "role": "Supporting · Leonid adventurer",
+          "description": "A large lion-headed leonid with a warm manner and a craftsman's curiosity. Gary helps Jason understand the world and its monsters while making hard training feel less like a lecture.",
+          "details": "Humor and hospitality do not make him less formidable in a fight. He is one of the people who makes Jason's new life feel like a community rather than a sequence of quests.",
+          "spoilerWarning": "Late Book 1 events put Gary and his closest companions in serious danger."
+        },
+        {
+          "id": "farrah-hurin",
+          "name": "Farrah Hurin",
+          "aliases": "Farrah",
+          "role": "Supporting · Mage and adventurer",
+          "description": "A powerful mage who teaches Jason to pay attention to aura and magical intent. Farrah is confident, sharp, and capable of turning destructive elemental magic into a controlled tool.",
+          "details": "She is part of the group that trains and protects Jason, and her confidence comes from experience rather than simple bravado. Her relationship with Rufus and Gary makes the team's history visible to Jason.",
+          "spoilerWarning": "Major end-of-book spoilers about the expedition and Farrah's fate."
+        },
+        {
+          "id": "anisa",
+          "name": "Anisa",
+          "aliases": "",
+          "role": "Supporting · Priestess and adventurer",
+          "description": "An elven priestess caught with other captives in a dangerous early encounter. Anisa is a capable combatant and healer whose actions show that support roles can be decisive under pressure.",
+          "details": "Her first meeting with Jason happens in a situation where quick assumptions can get people killed. The group must judge one another's intentions while escaping a hostile force.",
+          "spoilerWarning": "Book 1 contains spoilers about the captive group's escape and the danger that follows."
+        },
+        {
+          "id": "humphrey-geller",
+          "name": "Humphrey Geller",
+          "aliases": "Humphrey",
+          "role": "Supporting · Adventurer",
+          "description": "A young adventurer Jason meets in Greenstone. Humphrey has a strong family and social position, but his growth depends on becoming more decisive and taking responsibility for what he can do.",
+          "details": "Training and field assessments push him to confront hesitation. His friendship with Jason develops through shared work, not merely through status or family connections.",
+          "spoilerWarning": "No later-volume development included."
+        },
+        {
+          "id": "clive-standish",
+          "name": "Clive Standish",
+          "aliases": "Clive",
+          "role": "Supporting · Magic Society researcher",
+          "description": "A curious Magic Society adjunct who brings research habits and specialist knowledge to Jason's circle. Clive is interested in how magic works and is willing to investigate strange events rather than accepting the first explanation.",
+          "details": "His partnership with Jason combines field experience with careful analysis. The recurring joke around Clive's wife is a running gag, not a guide to his actual marriage.",
+          "spoilerWarning": "Book 1 reveals more of Clive's involvement in investigations around Greenstone."
+        },
+        {
+          "id": "sophie-wexler",
+          "name": "Sophie Wexler",
+          "aliases": "The Nightingale",
+          "role": "Supporting · Celestine and thief",
+          "description": "A fast, guarded celestine caught between criminal pressure and institutions that want to control her. Sophie is capable of protecting herself, but her freedom is limited by the people who believe they own her choices.",
+          "details": "Jason's pursuit of the truth about her robberies turns into a larger question about coercion, safety, and who has the right to decide what happens to her. Sophie is resourceful without being invulnerable.",
+          "spoilerWarning": "Sophie’s plans and the political arrangement around her are Book 1 spoilers."
+        },
+        {
+          "id": "cassandra-mercer",
+          "name": "Cassandra Mercer",
+          "aliases": "",
+          "role": "Supporting · Adventurer",
+          "description": "An adventurer Jason becomes close to in Greenstone. Cassandra has her own family pressures and professional identity, and she treats Jason as a person rather than just a strange outworlder with unusual powers.",
+          "details": "Her relationship with Jason develops amid the ordinary parts of city life as well as danger. The Mercer family brings social influence and conflict into their personal connection.",
+          "spoilerWarning": "Book 1 includes relationship and family-conspiracy spoilers."
+        },
+        {
+          "id": "elspeth-arella",
+          "name": "Elspeth Arella",
+          "aliases": "",
+          "role": "Supporting · Adventure Society director",
+          "description": "The director of the Greenstone Adventure Society branch. Elspeth works within a political institution where decisions about individual adventurers are connected to power, pressure, and public risk.",
+          "details": "She can be helpful and strategic at the same time. Jason's questions about Sophie's case make her priorities and the institution's responsibilities harder to ignore.",
+          "spoilerWarning": "Her role in the negotiations surrounding Sophie is a Book 1 spoiler."
+        },
+        {
+          "id": "jory-tillman",
+          "name": "Jory Tillman",
+          "aliases": "Jory",
+          "role": "Supporting · Clinic owner",
+          "description": "A healer and clinic owner Jason befriends in Greenstone. Jory's clinic serves people who do not have the wealth or influence to solve every problem through elite adventurers.",
+          "details": "The clinic gives Jason a practical way to invest in a community. Jory's work reflects a kind of heroism based on access to care and steady service.",
+          "spoilerWarning": "No later-volume development included."
+        },
+        {
+          "id": "thadwick-mercer",
+          "name": "Thadwick Mercer",
+          "aliases": "",
+          "role": "Antagonist · Mercer family member",
+          "description": "Cassandra's entitled brother, whose influence and business interests bring Jason into conflict with a scheme to take land from its owners. Thadwick expects people around him to make room for his plans.",
+          "details": "His role connects private family tension with Greenstone's power structures. Jason must decide how to oppose him without turning a solvable political problem into an uncontrolled fight.",
+          "spoilerWarning": "Book 1 spoilers about the land fraud and Thadwick's confrontation with Jason."
+        },
+        {
+          "id": "thalia-mercer",
+          "name": "Thalia Mercer",
+          "aliases": "",
+          "role": "Supporting · Mercer family matriarch",
+          "description": "A member of Greenstone's influential Mercer family and Cassandra's mother. Thalia has the standing and judgment to influence how Jason's conflict with the family can be resolved.",
+          "details": "Her conversations with Jason are negotiations between people who understand that public reputation and private interests both matter. She is not reducible to Thadwick's choices.",
+          "spoilerWarning": "Book 1 spoilers about the Mercer family's response to Thadwick's scheme."
+        },
+        {
+          "id": "vincent-trenslow",
+          "name": "Vincent Trenslow",
+          "aliases": "Vincent",
+          "role": "Supporting · Adventure Society official",
+          "description": "An honest Adventure Society official who assesses Jason and helps him understand how the organization works. Vincent's procedural knowledge makes him useful when a legal agreement matters as much as a sword.",
+          "details": "He can be principled while still operating inside a large institution. Jason's work with Vincent shows how administrative rules can be used to protect someone when the system is otherwise being turned against them.",
+          "spoilerWarning": "Book 1 spoilers about Vincent and Sophie's custody arrangement."
+        },
+        {
+          "id": "emir-bahadir",
+          "name": "Emir Bahadir",
+          "aliases": "Emir",
+          "role": "Supporting · Gold-rank adventurer",
+          "description": "A powerful adventurer with a cloud palace and a taste for rare magical discoveries. Emir has enough status to gather people and resources quickly, but his priorities extend beyond the immediate needs of Jason's group.",
+          "details": "He offers help while keeping his own long-term plans in view. Jason benefits from the connection but remains an independent actor rather than becoming Emir's subordinate.",
+          "spoilerWarning": "Late Book 1 reveals the human cost of Emir's expedition and his next proposal to Jason."
+        },
+        {
+          "id": "danielle-geller",
+          "name": "Danielle Geller",
+          "aliases": "",
+          "role": "Supporting · Silver-rank adventurer",
+          "description": "Humphrey's mother and an accomplished adventurer. Danielle's position and experience give Humphrey both support and expectations as he tries to become more decisive.",
+          "details": "Her family connection is part of Greenstone's social landscape, though her own career and judgment matter independently of Humphrey. Track the Geller family as a set of relationships rather than treating them as one political unit.",
+          "spoilerWarning": "No later-volume development included."
+        },
+        {
+          "id": "belinda",
+          "name": "Belinda",
+          "aliases": "",
+          "role": "Supporting · Sophie's friend",
+          "description": "A friend of Sophie Wexler whose safety is connected to the coercive arrangements surrounding Sophie. She provides a personal stake in the question of whether Jason can help Sophie gain control of her own future.",
+          "details": "Belinda is kept away from the center of the action for much of the book, but she matters to Sophie's decisions. This entry avoids details beyond her first-volume role.",
+          "spoilerWarning": "Book 1 spoilers about where Belinda is sheltered and why."
+        },
+        {
+          "id": "colin",
+          "name": "Colin",
+          "aliases": "",
+          "role": "Companion · Sanguine horror familiar",
+          "description": "A strange familiar Jason summons from the dangerous magic he encounters. Colin is an unsettling reminder that Jason's power can create companions and tools that look like monsters to everyone else.",
+          "details": "Jason's relationship with Colin is shaped by the rules and limitations of summoning. Colin's existence also reflects the unusual way Jason's afflictions turn threatening forces into something he can use.",
+          "spoilerWarning": "Colin's creation and first appearance are Book 1 spoilers."
+        },
+        {
+          "id": "landemere-vane",
+          "name": "Landemere Vane",
+          "aliases": "Lord Vane",
+          "role": "Noble and landowner",
+          "description": "A powerful local noble whose estate and influence bring Jason into contact with the political and social structure of his new world.",
+          "details": "The Vane household is among Jason’s earliest points of contact after arriving in the magical world.",
+          "spoilerWarning": "Book 1 details involving the Vane household are hidden."
+        }
+      ]
+    },
+    {
+      "packId": "hell-difficulty-tutorial-1-core-v1",
+      "bookTitle": "Hell Difficulty Tutorial",
+      "authors": "Cerim",
+      "characters": [
+        {
+          "id": "nathaniel-gwyn",
+          "name": "Nathaniel Gwyn",
+          "aliases": "Nat",
+          "role": "Protagonist · Tutorial survivor",
+          "description": "A reserved, analytical young man pulled from an ordinary bus ride into a lethal tutorial. Nat reacts to danger by observing rules, testing limits, and making decisions quickly, often while keeping his emotional responses hidden.",
+          "details": "He becomes intensely interested in mana and deliberately builds around that strength. His strategic instincts help the group, but his bluntness and willingness to take risks create friction. Track the gap between the detached way he describes himself and the care shown in some of his choices.",
+          "spoilerWarning": "Later first-book events test Nat's priorities and change the cost of his approach to survival."
+        },
+        {
+          "id": "tess-hansen",
+          "name": "Tess Hansen",
+          "aliases": "Tess",
+          "role": "Supporting · Nat's longtime friend",
+          "description": "An old friend of Nat who is transported with the bus passengers. She is steady under pressure, notices when Nat is hurt, and can challenge his decisions with the familiarity of someone who knew him before the tutorial.",
+          "details": "Tess contributes practical judgment and develops her own ability rather than relying on Nat to solve every problem. Their shared history is present from the start, though its complications are revealed gradually.",
+          "spoilerWarning": "Their pre-tutorial history and changing trust receive more context later in the series."
+        },
+        {
+          "id": "sophie-martinez",
+          "name": "Sophie Martinez",
+          "aliases": "Sophie",
+          "role": "Supporting · Protector",
+          "description": "An athletic, guarded passenger who is fiercely protective of her younger sister. Sophie is alert to threats and capable in a crisis, but she has her own judgment and does not simply fall in behind Nat.",
+          "details": "Her wary connection with Nat and her responsibility for Isabella shape her choices as the survivors decide how to travel and who can be trusted.",
+          "spoilerWarning": "Later books expand the history behind Sophie's first impressions of Nat."
+        },
+        {
+          "id": "isabella-martinez",
+          "name": "Isabella Martinez",
+          "aliases": "Izzy",
+          "role": "Supporting · Young survivor",
+          "description": "Sophie's much younger sister, a frightened child suddenly surrounded by unfamiliar monsters and adults. Her safety is a constant concern for Sophie and an important test of how the group treats its most vulnerable members.",
+          "details": "Isabella is not a fighter. Her presence affects travel, shelter, and risk decisions even when she is away from the active scouting party.",
+          "spoilerWarning": "No major first-book character reveal. Later-series status is intentionally omitted."
+        },
+        {
+          "id": "hadwin-harper",
+          "name": "Hadwin Harper",
+          "aliases": "Hadwin",
+          "role": "Supporting · Organizer",
+          "description": "A calm, authoritative passenger who helps organize the first survivors and approaches danger with practical preparation. His competence makes him one of the adults others look to when the group needs a plan.",
+          "details": "Hadwin and Nat recognize each other's ability while remaining cautious around one another. He brings weapons experience, leadership, and a more openly cooperative approach to survival.",
+          "spoilerWarning": "Their alliance and the limits of Hadwin's authority develop after the first encounters."
+        },
+        {
+          "id": "lily-chen",
+          "name": "Lily Chen",
+          "aliases": "Lily",
+          "role": "Supporting · Healer",
+          "description": "A shy teenage survivor whose gentle manner contrasts with the violence around the group. Lily's healing ability makes her essential, while the effort of using it places a real burden on her.",
+          "details": "She forms part of the younger survivors' circle and shows a quiet concern for Nat. Her value to the group is not only mechanical. She reminds the fighters that recovery and care are also survival work.",
+          "spoilerWarning": "First-floor events put significant emotional and physical pressure on Lily."
+        },
+        {
+          "id": "kim-min-jae",
+          "name": "Kim Min-Jae",
+          "aliases": "Min-Jae",
+          "role": "Supporting · Young survivor",
+          "description": "A thin, bespectacled teenager who begins withdrawn and anxious. He is willing to train and works hard to become useful rather than expecting the stronger survivors to carry him.",
+          "details": "His mind-oriented ability gives the group another kind of tool, and his progress offers a quieter measure of how ordinary passengers adapt to the tutorial.",
+          "spoilerWarning": "His ability and later role develop beyond the opening chapters."
+        },
+        {
+          "id": "kevin",
+          "name": "Kevin",
+          "aliases": "",
+          "role": "Supporting · Young survivor",
+          "description": "An outgoing teenager who uses jokes and optimism to stay engaged with the group. He wants to be a hero and is eager to participate even when his combat experience is limited.",
+          "details": "Kevin's enthusiasm can be useful morale, though courage does not make him prepared for the tutorial's consequences. His place in the group gives Nat a chance to see how his choices affect other people.",
+          "spoilerWarning": "Book 1 contains major changes to Kevin's situation."
+        },
+        {
+          "id": "biscuit",
+          "name": "Biscuit",
+          "aliases": "",
+          "role": "Companion · Corgi",
+          "description": "A small corgi carried along with the bus passengers into the tutorial. Biscuit is a little piece of ordinary life in an increasingly dangerous setting and quickly becomes someone the survivors want to protect.",
+          "details": "Keep this entry simple and add your own notes about who is caring for Biscuit as the group changes.",
+          "spoilerWarning": "No future-book details included."
+        },
+        {
+          "id": "damon",
+          "name": "Damon",
+          "aliases": "",
+          "role": "Minor · Passenger",
+          "description": "A broad, athletic passenger who volunteers for an early scouting trip and says his countryside background will help. His pointed hostility toward Nat adds tension to a group that already has little reason to trust strangers.",
+          "details": "Damon's early behavior makes him a useful reminder that the tutorial's danger comes from group dynamics as well as monsters.",
+          "spoilerWarning": "His role becomes clearer as the survivors confront threats from within their own group."
+        }
+      ]
+    },
+    {
+      "packId": "way-of-the-shaman-survival-quest-v1",
+      "bookTitle": "The Way of the Shaman: Survival Quest",
+      "authors": "Vasily Mahanenko",
+      "characters": [
+        {
+          "id": "mahan",
+          "name": "Mahan",
+          "aliases": "Daniel Mahan",
+          "role": "Protagonist · Prisoner and Shaman",
+          "description": "A technically minded man sentenced to serve time inside the full-sensation virtual world of Barliona. He approaches the game as a system to test, looking for overlooked rules and workable trades while trying to earn a route out of prison.",
+          "details": "Mahan begins as a miner and learns that crafting, social standing, and combat all matter in a place where a mistake can cost skills. His resourcefulness is paired with pride and a deep dislike of losing hard-won progress. The Shaman path grows from improvised rituals and experimentation rather than a ready-made build.",
+          "spoilerWarning": "By the end of Book 1 Mahan's class and role in the mine have changed substantially."
+        },
+        {
+          "id": "kart",
+          "name": "Kart",
+          "aliases": "Kartalonius",
+          "role": "Supporting · Prisoner and trader",
+          "description": "An experienced prisoner who becomes one of Mahan's first dependable allies in Pryke. Kart knows how the mine's social rules work and helps Mahan understand the difference between surviving a shift and building a useful position.",
+          "details": "A court-assigned Informant profession leaves him with an awkward route to advancement. He adapts by building other skills and looking for a trade. His loyalty is practical and costly, which gives Mahan a reason to repay him rather than treating the friendship as a simple game benefit.",
+          "spoilerWarning": "Book 1 includes a turning point in Kart's mine situation and Mahan's response to it."
+        },
+        {
+          "id": "rine",
+          "name": "Rine",
+          "aliases": "",
+          "role": "Supporting · Dwarf trader",
+          "description": "A dwarf merchant who buys ore and sells the knowledge, tools, and recipes that let prisoners make progress. Rine treats every deal as a negotiation and is not especially generous with his prices.",
+          "details": "Mahan learns that earning Rine's respect can be as useful as having enough coin. Rine's small personal habits and family attachments give the mine's economy a human scale.",
+          "spoilerWarning": "No later-volume information included."
+        },
+        {
+          "id": "orc-governor",
+          "name": "The Orc Governor",
+          "aliases": "Governor of Pryke",
+          "role": "Supporting · Mine authority",
+          "description": "The quiet, disciplined authority responsible for Pryke. He enforces the mine's rules consistently, including when Mahan's choices bring consequences, and he notices skill and effort even among prisoners.",
+          "details": "His restraint makes him difficult to read. Mahan's view of him shifts as the governor applies the law to conflicts between prisoners and to the work that keeps the mine running.",
+          "spoilerWarning": "A late Book 1 reveal adds context to his position and abilities."
+        },
+        {
+          "id": "bat",
+          "name": "Bat",
+          "aliases": "",
+          "role": "Antagonist · Gang leader",
+          "description": "A smiling, predatory prisoner who leads a powerful gang in Pryke. Bat treats weaker people as opportunities and uses the mine's violence and advancement rules to keep his group in control.",
+          "details": "His conflict with Mahan begins as a question of personal safety and becomes a test of whether Mahan will answer cruelty with calculated violence. Bat's followers do not all share the same commitment to him.",
+          "spoilerWarning": "Book 1 shows the direct consequences of Mahan's retaliation against Bat's group."
+        },
+        {
+          "id": "sakas",
+          "name": "Sakas",
+          "aliases": "",
+          "role": "Supporting · Orc woodcarver",
+          "description": "A skilled woodcarver who works with Mahan and becomes a trusted companion. Sakas contributes craft knowledge and steady help to the practical projects that make prison life more manageable.",
+          "details": "A mine assignment forces Mahan to decide whether to let a friend face a dangerous task alone. That choice becomes one of the clearest measures of how far his concern for other people can reach.",
+          "spoilerWarning": "The Dolma assignment and Mahan's decision are major Book 1 spoilers."
+        },
+        {
+          "id": "alt",
+          "name": "Alt",
+          "aliases": "Altarionus",
+          "role": "Supporting · Artist",
+          "description": "A prisoner whose artistic ability gives Mahan a collaborator for design and crafting. Alt's skill helps turn Mahan's ideas into objects with a social and practical value in the mine.",
+          "details": "He is part of the group of prisoners whose talents extend beyond mining or fighting. Track his contribution when the mine's economy and relationships shift.",
+          "spoilerWarning": "No later-volume information included."
+        },
+        {
+          "id": "eric",
+          "name": "Eric",
+          "aliases": "",
+          "role": "Supporting · Dungeon tank",
+          "description": "A veteran dwarf fighter Mahan meets on the Dolma expedition. Eric understands dungeon roles and brings the patience and durability the party needs while learning an unfamiliar mine together.",
+          "details": "He hopes to form a lasting group and sees the expedition as a chance to prove what a coordinated party can do. Mahan's flexible approach both helps and complicates Eric's plans.",
+          "spoilerWarning": "Dolma expedition spoilers."
+        },
+        {
+          "id": "clutzer",
+          "name": "Clutzer",
+          "aliases": "",
+          "role": "Supporting · Rogue",
+          "description": "A rogue and member of the Dolma party, known for looking for hidden opportunities and speaking in a strong, informal style. His way of reading a dungeon is different from Mahan's crafting-first mindset.",
+          "details": "Clutzer contributes scouting and tactical ideas when the party meets dangerous creatures. His proposals can be effective while still carrying risk for everyone involved.",
+          "spoilerWarning": "Dolma expedition spoilers."
+        },
+        {
+          "id": "marina",
+          "name": "Marina",
+          "aliases": "",
+          "role": "Supporting · Bet and catalyst",
+          "description": "A clever woman whose challenge to Mahan sets the chain of events leading to his sentence in Barliona. The initial wager is personal, but its consequences quickly grow far beyond the two people involved.",
+          "details": "Mahan's memories of Marina and the real-world events around the bet are incomplete from inside the game. Her part in his story stays emotionally complicated rather than resolving into a simple villain or love interest.",
+          "spoilerWarning": "Book 1 ending reveals new information about Marina's choices before Mahan entered the game."
+        }
+      ]
+    },
+    {
+      "packId": "necrotic-apocalypse-ravenous-v1",
+      "bookTitle": "Necrotic Apocalypse: Ravenous",
+      "authors": "David Petrie",
+      "characters": [
+        {
+          "id": "digby-graves",
+          "name": "Digby Graves",
+          "aliases": "Digby",
+          "role": "Protagonist · Undead necromancer",
+          "description": "A medieval peasant who wakes centuries later as an undead man in modern Seattle. Digby has grand ideas about his own importance, fragmented memories of how he died, and a hunger that makes first impressions difficult.",
+          "details": "His old-world assumptions collide with contemporary life while necrotic magic gives him influence over the dead. Digby's challenge is both practical and moral: learn what happened to him, control the curse he helped unleash, and decide what leadership of the undead should mean.",
+          "spoilerWarning": "Book 1 reveals more about Digby's death and the origin of the outbreak."
+        },
+        {
+          "id": "becca",
+          "name": "Becca",
+          "aliases": "",
+          "role": "Supporting · Human survivor",
+          "description": "A modern survivor who becomes one of the people connected to Digby's attempts to navigate a world falling into chaos. Becca's caution and ability to make her own decisions keep her from becoming a simple sidekick to the undead protagonist.",
+          "details": "Her relationship with Digby develops amid mistrust, danger, and the unusual fact that he may be both a threat and a useful ally. This entry stays within the first-book premise and avoids later-series outcomes.",
+          "spoilerWarning": "Book 1 contains a major reveal about Becca's circumstances and choices."
+        },
+        {
+          "id": "alex",
+          "name": "Alex",
+          "aliases": "",
+          "role": "Supporting · Survivor",
+          "description": "A survivor whose point of view helps show how the outbreak looks to people who were not raised in Digby's distant past. Alex brings a grounded, contemporary perspective to the strange rules emerging around the undead.",
+          "details": "He is associated with a raven companion, giving his part of the story a memorable animal partnership. Add personal observations about his motivations and trust as you read.",
+          "spoilerWarning": "No later-volume information included."
+        },
+        {
+          "id": "alex-raven",
+          "name": "Alex's Raven",
+          "aliases": "Undead raven companion",
+          "role": "Companion · Undead animal",
+          "description": "A raven traveling with Alex during the outbreak. The bird gives the human survivors a different kind of companion from the people and zombies around them.",
+          "details": "The name is descriptive because source references consulted for this starter pack do not consistently identify the raven by a personal name. Rename this entry if your edition supplies one.",
+          "spoilerWarning": "No later-volume information included."
+        },
+        {
+          "id": "the-curse",
+          "name": "The Necrotic Curse",
+          "aliases": "The outbreak",
+          "role": "Threat · Supernatural contagion",
+          "description": "The spreading force that transforms the crisis into an undead apocalypse. Its effects are tied to Digby's powers and to the questions he has about his own return.",
+          "details": "Use this entry to track what the story establishes about transmission, undead behavior, and Digby's possible control over the growing horde. It is recorded as a world character so readers can keep its clues together.",
+          "spoilerWarning": "The curse's connection to Digby's history is explored across Book 1."
+        },
+        {
+          "id": "the-charismatic-hunter",
+          "name": "The Charismatic Hunter",
+          "aliases": "Digby's hunter",
+          "role": "Antagonist · Figure from Digby's past",
+          "description": "A persuasive hunter connected to the events that led to Digby's death. Digby's fragmented memories keep the man's identity and motives incomplete, but the encounter left a deep mark on the way Digby understands blame and betrayal.",
+          "details": "This is a role-based entry because the first-volume reference material consulted does not consistently identify the hunter by name. Add the canonical name from your edition if you have it to hand.",
+          "spoilerWarning": "Book 1 flashbacks reveal more about Digby's last days and the hunter's part in them."
+        },
+        {
+          "id": "undead-horse",
+          "name": "The Undead Horse",
+          "aliases": "",
+          "role": "Companion · Reanimated mount",
+          "description": "A reanimated horse that becomes part of Digby's unusual circle of allies. Its existence reflects how necrotic magic can turn a familiar creature into a practical companion in the new apocalypse.",
+          "details": "The mount adds a darkly comic contrast to the modern setting and gives Digby a way to move through a city in collapse. No personal name is assigned here because the sources did not establish one.",
+          "spoilerWarning": "No later-volume information included."
+        }
+      ]
+    },
+    {
+      "packId": "book-of-the-dead-awakening-v1",
+      "bookTitle": "Book of the Dead: Awakening",
+      "authors": "RinoZ",
+      "characters": [
+        {
+          "id": "tyron-steelarm",
+          "name": "Tyron Steelarm",
+          "aliases": "",
+          "role": "Protagonist · Necromancer",
+          "description": "An eighteen-year-old preparing to follow his parents into the Slayer ranks when his Awakening grants him the forbidden Necromancer Class. Tyron refuses to surrender the future he has been given and leaves home to learn what the class can do.",
+          "details": "He begins without a mentor or a reliable guide to necromancy, so progress comes through reading, experimentation, and painful mistakes. Tyron wants to prove that a feared class does not dictate a person's morals, but survival pressures him to hide and make hard choices.",
+          "spoilerWarning": "Book 1 reveals how the authorities respond to Tyron's class and tests the loyalties of his family and friends."
+        },
+        {
+          "id": "dove",
+          "name": "Dove",
+          "aliases": "Dahved Levan",
+          "role": "Supporting · Bound spirit and mentor",
+          "description": "A former Summoner whose spirit is drawn into Tyron's early necromantic work. Dove has practical experience, a sharp sense of humor, and opinions of his own, making him a companion rather than a silent servant.",
+          "details": "He teaches Tyron how to think about magic and danger while also making clear that being bound limits his freedom. Their partnership brings guidance and companionship, with an ethical tension Tyron cannot solve simply by having good intentions.",
+          "spoilerWarning": "The nature and limits of Dove's bond, and Tyron's responsibility for it, are central Book 1 developments."
+        },
+        {
+          "id": "magnin-steelarm",
+          "name": "Magnin Steelarm",
+          "aliases": "",
+          "role": "Supporting · Slayer and father",
+          "description": "Tyron's father, a renowned Slayer whose work against dangerous creatures has kept him away from home for long stretches. He has helped shape the path Tyron expected to follow.",
+          "details": "Magnin's public duty and private love for his son come into conflict when Tyron's class becomes known. His choices show the personal cost of living under a system that compels Slayers to obey orders.",
+          "spoilerWarning": "Book 1 contains major spoilers about Magnin's response to Tyron's flight."
+        },
+        {
+          "id": "beory-steelarm",
+          "name": "Beory Steelarm",
+          "aliases": "",
+          "role": "Supporting · Sorceress and mother",
+          "description": "Tyron's mother, a powerful Sorceress and one of the people whose knowledge and example shaped his early life. Her family role becomes complicated when the authorities classify her son's new magic as a crime.",
+          "details": "Beory's choices reveal that strength and obedience are not the same thing. Her care for Tyron is expressed through actions under pressure rather than an easy escape from the rules around her.",
+          "spoilerWarning": "Book 1 contains major spoilers about Beory's response to the order concerning Tyron."
+        },
+        {
+          "id": "elsbeth",
+          "name": "Elsbeth",
+          "aliases": "",
+          "role": "Supporting · Friend from Foxbridge",
+          "description": "A friend Tyron leaves behind when he flees Foxbridge. Her perspective helps show the cost of his decision to keep the Necromancer Class and the uncertainty faced by people who remain in the town.",
+          "details": "Elsbeth's connection to Tyron is personal, but she is not simply a messenger for his story. Her own safety and judgment matter as the community reacts to his disappearance.",
+          "spoilerWarning": "Her later choices and involvement beyond the opening are intentionally omitted."
+        },
+        {
+          "id": "yor",
+          "name": "Yor",
+          "aliases": "",
+          "role": "Supporting · Vampire",
+          "description": "A vampire Tyron encounters during his flight. Yor introduces him to a different set of supernatural rules and relationships from those he knew in Foxbridge.",
+          "details": "Their early connection is shaped by debts and leverage as much as trust. Treat this as a first-book introduction, since later alliances and personal details are outside this pack's intended reading range.",
+          "spoilerWarning": "Yor's position and relationship to Tyron change after Book 1."
+        },
+        {
+          "id": "the-mayor",
+          "name": "The Mayor of Foxbridge",
+          "aliases": "",
+          "role": "Antagonist · Local authority",
+          "description": "The town official who reports Tyron's forbidden class to higher authorities. His decision helps turn Tyron's private awakening into a public pursuit.",
+          "details": "The mayor represents the pressure ordinary institutions face to enforce the rules around classes. His actions also make clear how much influence and fear can be concentrated in a small town.",
+          "spoilerWarning": "A decisive confrontation follows the report about Tyron's class."
+        }
+      ]
+    },
+    {
+      "packId": "defiance-of-the-fall-series-v2",
+      "bookTitle": "Defiance of the Fall",
+      "authors": "J.F. Brink; TheFirstDefier",
+      "characters": [
+        {
+          "id": "zac-atwood",
+          "name": "Zac Atwood",
+          "aliases": "Zac, Zachary Atwood",
+          "role": "Protagonist · survivor and cultivator",
+          "description": "Separated from his family when Earth enters a dangerous multiverse, Zac relies on grit and instinct to stay alive.",
+          "details": "His path joins System classes and cultivation as he learns to protect a settlement and face powers beyond Earth.",
+          "spoilerWarning": "Series-spanning details. Reveal after reaching the character's first appearance."
+        },
+        {
+          "id": "mackenzie-atwood",
+          "name": "Mackenzie Atwood",
+          "aliases": "Kenzie, MacKenzie",
+          "role": "Supporting · Zac's sister",
+          "description": "Kenzie is Zac's resourceful sister, separated from him in the chaos of the Integration.",
+          "details": "Her own growth and the search for her family run alongside Zac's struggle to build a home.",
+          "spoilerWarning": "Series-spanning details."
+        },
+        {
+          "id": "ogras",
+          "name": "Ogras",
+          "aliases": "",
+          "role": "Supporting · demon cultivator and strategist",
+          "description": "A clever demon whose self-interest, humor, and combat talent make him hard to read.",
+          "details": "His knowledge of demon society and shadow techniques makes him a valuable, complicated ally to Zac.",
+          "spoilerWarning": "Series-spanning details."
+        },
+        {
+          "id": "hannah-atwood",
+          "name": "Hannah Atwood",
+          "aliases": "Hannah",
+          "role": "Supporting · member of the Atwood family",
+          "description": "Hannah is part of Zac's family circle and one of the people he hopes to find after the world changes.",
+          "details": "Her story is revealed gradually and remains emotionally important to Zac.",
+          "spoilerWarning": "Family and location details can spoil later books."
+        },
+        {
+          "id": "emily-atwood",
+          "name": "Emily Atwood",
+          "aliases": "Emily",
+          "role": "Supporting · member of the Atwood family",
+          "description": "Emily is connected to Zac's family and becomes involved in the community he helps build.",
+          "details": "She brings an everyday civilian perspective to the System's upheaval.",
+          "spoilerWarning": "Series-spanning details."
+        },
+        {
+          "id": "thea-marshall",
+          "name": "Thea Marshall",
+          "aliases": "Thea",
+          "role": "Supporting · alliance leader",
+          "description": "Thea is an accomplished fighter and leader who negotiates with Zac from a position of her own strength.",
+          "details": "Her alliance brings political reach and distinct priorities to the settlement's defense.",
+          "spoilerWarning": "Series-spanning details."
+        },
+        {
+          "id": "billy-dotf",
+          "name": "Billy",
+          "aliases": "",
+          "role": "Supporting · Thea's ally",
+          "description": "Billy is a formidable close-range fighter associated with Thea's alliance.",
+          "details": "His unusual physical abilities and humor make him memorable in both battle and conversation.",
+          "spoilerWarning": "Series-spanning details."
+        },
+        {
+          "id": "alan-dotf",
+          "name": "Alan",
+          "aliases": "",
+          "role": "Supporting · teacher",
+          "description": "Alan helps Zac understand cultivation, System advancement, and the wider multiverse.",
+          "details": "His lessons offer context, though Zac must still choose which risks and paths to accept.",
+          "spoilerWarning": "Series-spanning details."
+        },
+        {
+          "id": "alea-dotf",
+          "name": "Alea",
+          "aliases": "",
+          "role": "Supporting · demon fighter",
+          "description": "Alea is a skilled demon combatant and one of Ogras's trusted companions.",
+          "details": "She is a dangerous specialist who develops a wary connection with Zac.",
+          "spoilerWarning": "Series-spanning details."
+        },
+        {
+          "id": "janos-dotf",
+          "name": "Janos",
+          "aliases": "",
+          "role": "Supporting · illusion mage",
+          "description": "Janos uses illusion magic to obscure allies and reshape a battlefield.",
+          "details": "His support skills create openings that direct strength alone cannot provide.",
+          "spoilerWarning": "Series-spanning details."
+        },
+        {
+          "id": "namis-dotf",
+          "name": "Namis",
+          "aliases": "",
+          "role": "Supporting · shadow assassin",
+          "description": "Namis is a quiet, dangerous fighter who specializes in shadow and assassination.",
+          "details": "She is one of the experienced retainers trusted by Ogras.",
+          "spoilerWarning": "Series-spanning details."
+        },
+        {
+          "id": "ilvir-dotf",
+          "name": "Ilvir",
+          "aliases": "",
+          "role": "Supporting · demon strongman",
+          "description": "Ilvir is a physically powerful demon among Ogras's specialists.",
+          "details": "His strength and command of opposing forces support the group's defense.",
+          "spoilerWarning": "Series-spanning details."
+        }
+      ]
+    },
+    {
+      "packId": "the-primal-hunter-series-v2",
+      "bookTitle": "The Primal Hunter",
+      "authors": "Zogarth",
+      "characters": [
+        {
+          "id": "jake-thayne",
+          "name": "Jake Thayne",
+          "aliases": "Jake",
+          "role": "Protagonist · archer and hunter",
+          "description": "A reserved office worker, Jake discovers that his instinct for danger is an exceptional advantage in a lethal tutorial.",
+          "details": "Archery, alchemy, and an increasingly strong hunting instinct shape his independent path.",
+          "spoilerWarning": "Series-spanning details."
+        },
+        {
+          "id": "jacob-primal",
+          "name": "Jacob",
+          "aliases": "",
+          "role": "Supporting · former supervisor",
+          "description": "Jacob is Jake's charismatic supervisor and friend, more at ease organizing people than Jake is.",
+          "details": "Their contrasting temperaments affect the choices made by their tutorial group.",
+          "spoilerWarning": "Series-spanning details."
+        },
+        {
+          "id": "richard-primal",
+          "name": "Richard",
+          "aliases": "",
+          "role": "Antagonist · settlement leader",
+          "description": "Richard tries to create safety by bringing tutorial survivors under a strong central authority.",
+          "details": "His controlling methods put him in conflict with Jake's preference for independence.",
+          "spoilerWarning": "Book 1 spoilers."
+        },
+        {
+          "id": "caroline-primal",
+          "name": "Caroline",
+          "aliases": "",
+          "role": "Supporting · healer",
+          "description": "Caroline is a healer among Jake's office coworkers, and her skill becomes strategically valuable.",
+          "details": "Her position is shaped by the competing demands of safety and faction politics.",
+          "spoilerWarning": "Book 1 spoilers."
+        },
+        {
+          "id": "bertram-primal",
+          "name": "Bertram",
+          "aliases": "",
+          "role": "Supporting · survivor",
+          "description": "A physically imposing but gentle member of Jake's elevator group.",
+          "details": "His strength is useful, while his calm nature separates him from more aggressive survivors.",
+          "spoilerWarning": "Book 1 details."
+        },
+        {
+          "id": "william-primal",
+          "name": "William",
+          "aliases": "",
+          "role": "Antagonist · faction strategist",
+          "description": "William quietly manipulates tensions among the human survivor groups.",
+          "details": "His planning makes conflict between settlements as dangerous as the tutorial's monsters.",
+          "spoilerWarning": "Book 1 spoilers."
+        },
+        {
+          "id": "sylphie",
+          "name": "Sylphie",
+          "aliases": "",
+          "role": "Companion · hawk",
+          "description": "Sylphie is Jake's unusual hawk companion, raised and protected as their bond develops.",
+          "details": "Her wind affinity and growing abilities make her both partner and family.",
+          "spoilerWarning": "Series-spanning details."
+        },
+        {
+          "id": "malefic-viper",
+          "name": "Malefic Viper",
+          "aliases": "Villy, Viper",
+          "role": "Supporting · primordial patron",
+          "description": "An ancient being who takes an interest in Jake's unusual potential and offers knowledge with a sharp sense of humor.",
+          "details": "His guidance in alchemy and multiversal affairs helps Jake understand powers beyond the tutorial.",
+          "spoilerWarning": "Later-volume information."
+        },
+        {
+          "id": "miranda-primal",
+          "name": "Miranda",
+          "aliases": "",
+          "role": "Supporting · Haven organizer",
+          "description": "Miranda helps manage the settlement Jake establishes and its day-to-day needs.",
+          "details": "She balances Jake's ambitions with the safety of the community.",
+          "spoilerWarning": "Later-volume information."
+        },
+        {
+          "id": "sword-saint-primal",
+          "name": "Sword Saint",
+          "aliases": "Miyamoto",
+          "role": "Supporting · master swordsman",
+          "description": "A formidable swordsman and elder of the Noboru family.",
+          "details": "His discipline and experience contrast with Jake's instinct-driven approach.",
+          "spoilerWarning": "Later-volume information."
+        },
+        {
+          "id": "reika-primal",
+          "name": "Reika",
+          "aliases": "",
+          "role": "Supporting · alchemist",
+          "description": "An ambitious alchemist connected to the Noboru family and the Sword Saint.",
+          "details": "Her work ties Jake's relationships to the series' growing alchemical world.",
+          "spoilerWarning": "Later-volume information."
+        }
+      ]
+    },
+    {
+      "packId": "wandering-inn-series-v2",
+      "bookTitle": "The Wandering Inn",
+      "authors": "pirateaba",
+      "characters": [
+        {
+          "id": "erin-solstice",
+          "name": "Erin Solstice",
+          "aliases": "Erin",
+          "role": "Protagonist · innkeeper",
+          "description": "Erin is a young woman from Earth who takes shelter in an abandoned inn in a dangerous fantasy world.",
+          "details": "Chess, hospitality, stubborn fairness, and a willingness to connect unlikely people shape her inn.",
+          "spoilerWarning": "Series details may include developments beyond the first volume."
+        },
+        {
+          "id": "ryoka-griffin",
+          "name": "Ryoka Griffin",
+          "aliases": "Ryoka",
+          "role": "Protagonist · runner",
+          "description": "Another Earth-born outsider, Ryoka earns money as a fast courier and rejects the world's class system.",
+          "details": "Her independence and guarded nature lead her to take risky work rather than accept help.",
+          "spoilerWarning": "Series details may include developments beyond the first volume."
+        },
+        {
+          "id": "relc",
+          "name": "Relc Grasstongue",
+          "aliases": "Relc",
+          "role": "Supporting · City Watch guard",
+          "description": "Relc is a blunt, imposing drake and member of Liscor's City Watch.",
+          "details": "His straightforward approach makes him one of Erin's first local contacts.",
+          "spoilerWarning": "Series details may include developments beyond the first volume."
+        },
+        {
+          "id": "klbkch",
+          "name": "Klbkch",
+          "aliases": "Klbkchhezeim",
+          "role": "Supporting · Antinium guardsman",
+          "description": "A senior Antinium guardsman who works with Relc and carefully observes the people around him.",
+          "details": "His choices balance personal judgment against the obligations of his hive.",
+          "spoilerWarning": "Series details may include developments beyond the first volume."
+        },
+        {
+          "id": "rags",
+          "name": "Rags",
+          "aliases": "",
+          "role": "Supporting · goblin leader",
+          "description": "Rags is a young goblin who leads a small, vulnerable group and works to keep her people alive.",
+          "details": "Her friendship with Erin challenges the assumption that goblins must be enemies.",
+          "spoilerWarning": "Later-volume development."
+        },
+        {
+          "id": "pisces",
+          "name": "Pisces Jealnet",
+          "aliases": "Pisces",
+          "role": "Supporting · mage and necromancer",
+          "description": "Pisces is a proud human mage trained at Wistram whose studies include necromancy.",
+          "details": "A hostile first encounter with Erin grows into a recurring relationship with the inn.",
+          "spoilerWarning": "Series details may include developments beyond the first volume."
+        },
+        {
+          "id": "selys-shaeronn",
+          "name": "Selys Shaeronn",
+          "aliases": "Selys",
+          "role": "Supporting · guild receptionist",
+          "description": "Selys works at Liscor's Adventurers' Guild and helps newcomers understand the city.",
+          "details": "Her growing social circle connects her to the inn and its community.",
+          "spoilerWarning": "Series details may include developments beyond the first volume."
+        },
+        {
+          "id": "olesm-swifttail",
+          "name": "Olesm Swifttail",
+          "aliases": "Olesm",
+          "role": "Supporting · tactician",
+          "description": "Olesm is a drake strategist and enthusiastic chess player.",
+          "details": "Erin's skill at the game surprises him and broadens his sense of strategy.",
+          "spoilerWarning": "Series details may include developments beyond the first volume."
+        },
+        {
+          "id": "krshia-silverfang",
+          "name": "Krshia Silverfang",
+          "aliases": "Krshia",
+          "role": "Supporting · gnoll merchant",
+          "description": "Krshia is a practical shopkeeper who offers Erin a fair welcome in Liscor's market.",
+          "details": "She becomes a useful business contact and friend.",
+          "spoilerWarning": "Series details may include developments beyond the first volume."
+        },
+        {
+          "id": "magnolia-reinhart",
+          "name": "Magnolia Reinhart",
+          "aliases": "Magnolia",
+          "role": "Supporting · noblewoman",
+          "description": "Magnolia is a powerful noble who hires runners for valuable deliveries and quickly notices unusual details.",
+          "details": "Her interest in Ryoka is difficult for the secretive runner to evade.",
+          "spoilerWarning": "Series details may include developments beyond the first volume."
+        },
+        {
+          "id": "garia-strongheart",
+          "name": "Garia Strongheart",
+          "aliases": "Garia",
+          "role": "Supporting · runner",
+          "description": "A sociable city runner who warns Ryoka about dangerous work and offers to cooperate.",
+          "details": "Her friendliness contrasts with Ryoka's preference for running alone.",
+          "spoilerWarning": "Series details may include developments beyond the first volume."
+        },
+        {
+          "id": "fals-kent",
+          "name": "Fals Kent",
+          "aliases": "Fals",
+          "role": "Supporting · senior runner",
+          "description": "Fals is an influential runner who expects newcomers to respect the profession's informal rules.",
+          "details": "His standing becomes a source of pressure when Ryoka competes for deliveries.",
+          "spoilerWarning": "Early-series details."
+        },
+        {
+          "id": "calruz",
+          "name": "Calruz",
+          "aliases": "",
+          "role": "Supporting · adventurer captain",
+          "description": "Calruz is a Minotaur captain of the Horns of Hammerad, guided by a strong sense of honor.",
+          "details": "A dangerous delivery by Ryoka helps his company survive, leaving him indebted to her.",
+          "spoilerWarning": "Series details may include developments beyond the first volume."
+        },
+        {
+          "id": "persua",
+          "name": "Persua",
+          "aliases": "",
+          "role": "Antagonist · rival runner",
+          "description": "Persua is a competitive city runner who sees Ryoka as a threat to profitable work.",
+          "details": "She is willing to intimidate a rival to protect her position.",
+          "spoilerWarning": "Early-series details."
+        },
+        {
+          "id": "toren",
+          "name": "Toren",
+          "aliases": "",
+          "role": "Supporting · animated skeleton",
+          "description": "Toren is the name Erin gives to a skeleton servant provided through Pisces's necromancy.",
+          "details": "Tireless and awkward, he becomes an unexpectedly persistent member of the inn's household.",
+          "spoilerWarning": "Series details may include developments beyond the first volume."
+        },
+        {
+          "id": "yvlon-byres",
+          "name": "Yvlon Byres",
+          "aliases": "Yvlon",
+          "role": "Supporting · adventurer captain",
+          "description": "Yvlon is an armored warrior from a noble family and captain of the Silver Spears.",
+          "details": "Her company is drawn toward Liscor's newly uncovered ruins.",
+          "spoilerWarning": "Series details may include developments beyond the first volume."
+        },
+        {
+          "id": "pawn",
+          "name": "Pawn",
+          "aliases": "",
+          "role": "Supporting · Antinium worker",
+          "description": "Pawn begins to develop a personal identity beyond the labor assigned to him.",
+          "details": "His story explores individuality, belief, and belonging within a collective.",
+          "spoilerWarning": "Later-volume development."
+        },
+        {
+          "id": "lyonette-du-marquin",
+          "name": "Lyonette du Marquin",
+          "aliases": "Lyonette",
+          "role": "Supporting · displaced princess",
+          "description": "Lyonette is a proud royal whose difficult circumstances bring her to Erin's inn.",
+          "details": "The inn becomes part of her path toward responsibility and self-determination.",
+          "spoilerWarning": "Later-volume development."
+        },
+        {
+          "id": "mrsha",
+          "name": "Mrsha",
+          "aliases": "",
+          "role": "Supporting · gnoll child",
+          "description": "Mrsha is a curious young gnoll who becomes part of the inn's found family.",
+          "details": "Her relationships connect the inn's many different people.",
+          "spoilerWarning": "Later-volume development."
+        }
+      ]
+    },
+    {
+      "packId": "azarinth-healer-series-v1",
+      "bookTitle": "Azarinth Healer",
+      "authors": "Rhaegar",
+      "characters": [
+        {
+          "id": "ilea-spears",
+          "name": "Ilea Spears",
+          "aliases": "Ilea, Lilith",
+          "role": "Protagonist · healer and brawler",
+          "description": "Ilea is a kickboxer from Earth who wakes in Elos and discovers a rare class combining close combat with healing.",
+          "details": "She is curious, stubborn, and enjoys testing herself against dangerous opponents.",
+          "spoilerWarning": "Book 1 and later-volume details."
+        },
+        {
+          "id": "dale-riverwatch",
+          "name": "Dale",
+          "aliases": "",
+          "role": "Supporting · Riverwatch guard",
+          "description": "Dale recruits Ilea to heal people after an attack and helps her find her footing in Riverwatch.",
+          "details": "His fair treatment makes him one of her first reliable contacts.",
+          "spoilerWarning": "Book 1 details."
+        },
+        {
+          "id": "maria-azarinth",
+          "name": "Maria",
+          "aliases": "",
+          "role": "Supporting · library attendant",
+          "description": "Maria works at the Riverwatch library and introduces Ilea to local customs and dangers.",
+          "details": "She provides early context about classes, geography, and the independent cities.",
+          "spoilerWarning": "Book 1 details."
+        },
+        {
+          "id": "alice-forkspear",
+          "name": "Alice Forkspear",
+          "aliases": "Alice",
+          "role": "Supporting · healer and noble",
+          "description": "Alice is a healer whom Ilea rescues from kidnappers and a serious wound.",
+          "details": "Her hospitality and trust give Ilea an early ally in an unfamiliar society.",
+          "spoilerWarning": "Book 1 details."
+        },
+        {
+          "id": "earl-azarinth",
+          "name": "Earl",
+          "aliases": "",
+          "role": "Supporting · smith",
+          "description": "Earl helps Ilea turn unusual monster materials into mobile, practical equipment.",
+          "details": "He pays attention to the way she fights and adapts gear to suit it.",
+          "spoilerWarning": "Book 1 details."
+        },
+        {
+          "id": "aaron-azarinth",
+          "name": "Aaron",
+          "aliases": "",
+          "role": "Supporting · bard and fighter",
+          "description": "Aaron uses music and enhancement magic as part of an unconventional combat style.",
+          "details": "He gives Ilea early lessons about skills and the value of allies.",
+          "spoilerWarning": "Book 1 details."
+        },
+        {
+          "id": "eleonora-azarinth",
+          "name": "Eleonora",
+          "aliases": "Ellie",
+          "role": "Supporting · enchantress and beast tamer",
+          "description": "Eleonora uses animal companions and prepared magical devices in combat.",
+          "details": "Her tactics show Ilea alternatives to relying only on her own body and healing.",
+          "spoilerWarning": "Book 1 details."
+        },
+        {
+          "id": "felicia-redleaf",
+          "name": "Felicia Redleaf",
+          "aliases": "Felicia",
+          "role": "Supporting · mage and noble",
+          "description": "Felicia is part of a dangerous expedition and approaches unfamiliar fighters cautiously.",
+          "details": "Her group asks Ilea to seek them out again when she is stronger.",
+          "spoilerWarning": "Book 1 and later-volume details."
+        },
+        {
+          "id": "edwin-azarinth",
+          "name": "Edwin",
+          "aliases": "",
+          "role": "Supporting · warrior",
+          "description": "Edwin tests Ilea in a spar and evaluates her combat skill.",
+          "details": "His feedback helps her understand the difference between endurance and technique.",
+          "spoilerWarning": "Book 1 details."
+        },
+        {
+          "id": "aliana-azarinth",
+          "name": "Aliana",
+          "aliases": "",
+          "role": "Supporting · adventurer",
+          "description": "Aliana travels with Edwin and Felicia and helps defuse a tense first meeting with Ilea.",
+          "details": "She is part of the expedition whose plans connect Ilea to a wider world.",
+          "spoilerWarning": "Book 1 details."
+        },
+        {
+          "id": "lorcan-agor",
+          "name": "Lorcan Agor",
+          "aliases": "Agor",
+          "role": "Supporting · expedition leader",
+          "description": "Lorcan leads an expedition into dangerous ruins with a team of specialists.",
+          "details": "Ilea works with the group while keeping her own identity guarded.",
+          "spoilerWarning": "Book 1 details."
+        },
+        {
+          "id": "walter-azarinth",
+          "name": "Walter",
+          "aliases": "Ethinu Skorn",
+          "role": "Supporting · necromancer",
+          "description": "Walter is an elder among a community of necromancers, friendly toward Ilea but wary of her unusual power.",
+          "details": "His knowledge offers a glimpse into people who survive by staying hidden.",
+          "spoilerWarning": "Series details."
+        }
+      ]
+    },
+    {
+      "packId": "all-the-skills-series-v1",
+      "bookTitle": "All the Skills",
+      "authors": "Honour Rae",
+      "characters": [
+        {
+          "id": "arthur-all-skills",
+          "name": "Arthur",
+          "aliases": "Arthur de Trenton",
+          "role": "Protagonist · card learner",
+          "description": "Arthur is a village boy whose possession of a rare card forces him to leave home and build a future on the road.",
+          "details": "Resourceful but inexperienced, he must learn how the card system works while evading a powerful local ruler.",
+          "spoilerWarning": "Book 1 details."
+        },
+        {
+          "id": "horatio",
+          "name": "Horatio",
+          "aliases": "",
+          "role": "Supporting · card collector",
+          "description": "A sharp-tongued traveler and card collector who befriends Arthur and understands more about the card system.",
+          "details": "His experience balances Arthur's enthusiasm and inexperience.",
+          "spoilerWarning": "Book 1 details."
+        },
+        {
+          "id": "freyja-all-skills",
+          "name": "Freyja",
+          "aliases": "",
+          "role": "Supporting · tutor and ally",
+          "description": "Freyja shares practical knowledge and encourages Arthur to think carefully about developing his cards.",
+          "details": "Her instruction helps him turn new powers into a deliberate path.",
+          "spoilerWarning": "Book 1 details."
+        },
+        {
+          "id": "brixaby",
+          "name": "Brixaby",
+          "aliases": "",
+          "role": "Supporting · dragon",
+          "description": "Brixaby is a dragon connected to the extraordinary card Arthur carries.",
+          "details": "His presence draws Arthur into the world of dragon riders and powerful card users.",
+          "spoilerWarning": "Book 1 details."
+        },
+        {
+          "id": "arthurs-father-all-skills",
+          "name": "Arthur's Father",
+          "aliases": "Father de Trenton",
+          "role": "Supporting · former noble",
+          "description": "Arthur's father raises him in a border village under the Baron's rule.",
+          "details": "His advice helps Arthur decide when to risk leaving home.",
+          "spoilerWarning": "Book 1 details."
+        },
+        {
+          "id": "baron-all-skills",
+          "name": "The Baron",
+          "aliases": "Baron of Border Village 49",
+          "role": "Antagonist · local ruler",
+          "description": "The Baron controls Arthur's village and wants to recover a valuable card outside his control.",
+          "details": "His power makes Arthur's secret dangerous and forces him to flee.",
+          "spoilerWarning": "Book 1 details."
+        },
+        {
+          "id": "lung-bai",
+          "name": "Lung Bai",
+          "aliases": "",
+          "role": "Supporting · dragon rider",
+          "description": "Lung Bai is a dragon rider whose knowledge shows Arthur a more experienced side of card magic.",
+          "details": "She belongs to the wider network of riders important to Arthur's journey.",
+          "spoilerWarning": "Series details."
+        },
+        {
+          "id": "guardian-dragons",
+          "name": "Guardian Dragons",
+          "aliases": "",
+          "role": "Faction · dragon guardians",
+          "description": "The guardian dragons are powerful beings whose riders and cards influence the kingdom.",
+          "details": "Their loyalties and relationships with riders are closely tied to the card system.",
+          "spoilerWarning": "Series details."
+        }
+      ]
+    },
+    {
+      "packId": "beneath-dragoneye-moons-series-v1",
+      "bookTitle": "Beneath the Dragoneye Moons",
+      "authors": "Selkie Myth",
+      "characters": [
+        {
+          "id": "elaine-cato",
+          "name": "Elaine Cato",
+          "aliases": "Elaine",
+          "role": "Protagonist · healer",
+          "description": "Elaine is reborn in the Republic of Remus with fragments of her former life's memories and a drive to help people.",
+          "details": "Her medical knowledge and sense of justice lead her into conflict with local rules and power structures.",
+          "spoilerWarning": "Book 1 details."
+        },
+        {
+          "id": "artemis-btdm",
+          "name": "Artemis",
+          "aliases": "",
+          "role": "Supporting · ranger and mentor",
+          "description": "A powerful ranger and mage who becomes Elaine's mentor and protector.",
+          "details": "Her lightning and earth magic are matched by a demanding, humorous teaching style.",
+          "spoilerWarning": "Book 1 details."
+        },
+        {
+          "id": "julius-btdm",
+          "name": "Julius",
+          "aliases": "",
+          "role": "Supporting · Ranger Squad 4 leader",
+          "description": "Julius leads Ranger Squad 4 and allows Elaine to travel with the team despite her lack of experience.",
+          "details": "Strict but fair, he eventually recognizes her work and commitment.",
+          "spoilerWarning": "Book 1 details."
+        },
+        {
+          "id": "lyra-btdm",
+          "name": "Lyra",
+          "aliases": "",
+          "role": "Supporting · Elaine's childhood friend",
+          "description": "Lyra is Elaine's closest childhood friend and the reason behind a defining promise.",
+          "details": "Their bond shapes Elaine's reasons for studying healing.",
+          "spoilerWarning": "Book 1 spoilers."
+        },
+        {
+          "id": "kallisto-btdm",
+          "name": "Kallisto",
+          "aliases": "",
+          "role": "Supporting · Ranger and shield fighter",
+          "description": "Kallisto is a strong front-line member of Squad 4 whom Elaine helps during a dangerous encounter.",
+          "details": "He helps the team come to trust her as more than a tag-along.",
+          "spoilerWarning": "Book 1 details."
+        },
+        {
+          "id": "arthur-btdm",
+          "name": "Arthur",
+          "aliases": "",
+          "role": "Supporting · poison specialist",
+          "description": "Arthur is a stealthy ranger and poison specialist with a talent for surprising people.",
+          "details": "His humor and love of old stories make him a distinctive member of Squad 4.",
+          "spoilerWarning": "Book 1 details."
+        },
+        {
+          "id": "maximus-btdm",
+          "name": "Maximus",
+          "aliases": "",
+          "role": "Supporting · equipment specialist",
+          "description": "Maximus is a Squad 4 member interested in equipment and Elaine's unusual abilities.",
+          "details": "His practical expertise helps the group equip a healer who fights at close range.",
+          "spoilerWarning": "Book 1 details."
+        },
+        {
+          "id": "origen-btdm",
+          "name": "Origen",
+          "aliases": "",
+          "role": "Supporting · inscriptionist",
+          "description": "A quiet Laconian inscriptionist who travels with Ranger Squad 4.",
+          "details": "He speaks little but shows respect through the moments when he chooses to speak up.",
+          "spoilerWarning": "Book 1 details."
+        },
+        {
+          "id": "julia-cato",
+          "name": "Julia Cato",
+          "aliases": "",
+          "role": "Supporting · Elaine's mother",
+          "description": "Julia is Elaine's mother, who loves her while navigating restrictive civic customs.",
+          "details": "Elaine's decision to leave creates strain within a family that cares for her.",
+          "spoilerWarning": "Book 1 details."
+        },
+        {
+          "id": "marcus-cato",
+          "name": "Marcus Elainus Cato",
+          "aliases": "Marcus Cato",
+          "role": "Supporting · Elaine's father",
+          "description": "Marcus is Elaine's father and a citizen of the Republic.",
+          "details": "Elaine's healing affects him, while her departure tests their relationship.",
+          "spoilerWarning": "Book 1 details."
+        },
+        {
+          "id": "kerberos-btdm",
+          "name": "Kerberos",
+          "aliases": "",
+          "role": "Antagonist · arranged fiancé",
+          "description": "Kerberos is the son of a powerful citizen and the man Elaine is expected to marry.",
+          "details": "Her rejection of the engagement is a step toward an independent life.",
+          "spoilerWarning": "Book 1 details."
+        },
+        {
+          "id": "themis-btdm",
+          "name": "Themis",
+          "aliases": "",
+          "role": "Supporting · rescued child",
+          "description": "Themis is a young enslaved boy Elaine carries to safety during a fire.",
+          "details": "His rescue shows how Elaine's medical knowledge and conscience can place her in danger.",
+          "spoilerWarning": "Book 1 details."
+        },
+        {
+          "id": "bluebeard-btdm",
+          "name": "Bluebeard",
+          "aliases": "",
+          "role": "Supporting · Hunting Sentinel",
+          "description": "Bluebeard is a powerful Sentinel tasked with tracking dangerous high-level classers.",
+          "details": "He travels with the bonded dinosaur Katastrofi.",
+          "spoilerWarning": "Book 1 details."
+        },
+        {
+          "id": "katastrofi-btdm",
+          "name": "Katastrofi",
+          "aliases": "",
+          "role": "Companion · bonded dinosaur",
+          "description": "Katastrofi is the dinosaur companion bonded to the Sentinel Bluebeard.",
+          "details": "The creature makes Bluebeard's status clear to travelers.",
+          "spoilerWarning": "Book 1 details."
+        }
+      ]
+    },
+    {
+      "packId": "path-of-ascension-series-v1",
+      "bookTitle": "The Path of Ascension",
+      "authors": "C. Mantis",
+      "characters": [
+        {
+          "id": "matt-path",
+          "name": "Matt",
+          "aliases": "Matthew",
+          "role": "Protagonist · aspiring Pather",
+          "description": "Matt is an orphan whose unusual Talent is rejected by ordinary guilds, but he keeps pursuing the Path of Ascension.",
+          "details": "His tiny starting mana pool and distinctive ability force him to find creative ways to grow.",
+          "spoilerWarning": "Book 1 details."
+        },
+        {
+          "id": "liz-moore",
+          "name": "Elizabeth Moore",
+          "aliases": "Liz",
+          "role": "Supporting · blood mage",
+          "description": "Liz is a skilled blood mage Matt meets during training and becomes his closest partner on the Path.",
+          "details": "Her discipline and powerful bloodline complement Matt's unusual approach.",
+          "spoilerWarning": "Book 1 details."
+        },
+        {
+          "id": "melinda-path",
+          "name": "Melinda",
+          "aliases": "",
+          "role": "Supporting · delver and mentor",
+          "description": "Melinda brings Matt into a party and helps him navigate his first rifts.",
+          "details": "Her team models the cooperation expected of delvers in the Empire.",
+          "spoilerWarning": "Book 1 details."
+        },
+        {
+          "id": "griff-path",
+          "name": "Griff",
+          "aliases": "",
+          "role": "Supporting · PlayPen leader",
+          "description": "Griff is a senior member of the PlayPen who guides Matt's early training.",
+          "details": "He advises Matt to keep his unusual Talent private.",
+          "spoilerWarning": "Book 1 details."
+        },
+        {
+          "id": "emmanuel-path",
+          "name": "Emperor Emmanuel",
+          "aliases": "The Emperor",
+          "role": "Supporting · ruler",
+          "description": "A powerful Ascender who rules the Empire and takes an interest in the mystery of Matt's Talent.",
+          "details": "His attention offers opportunity while increasing scrutiny.",
+          "spoilerWarning": "Book 1 details."
+        },
+        {
+          "id": "aster-path",
+          "name": "Aster",
+          "aliases": "",
+          "role": "Companion · bonded creature",
+          "description": "A curious companion connected to Matt's life on the Path who grows into a capable ally.",
+          "details": "Her bond with Matt is treated as family and becomes central to their group.",
+          "spoilerWarning": "Later-volume details."
+        },
+        {
+          "id": "luna-path",
+          "name": "Luna",
+          "aliases": "",
+          "role": "Supporting · mentor",
+          "description": "Luna is a powerful mentor whose advice and training influence Matt and Liz.",
+          "details": "She offers a broader perspective on risk and long-term growth.",
+          "spoilerWarning": "Later-volume details."
+        },
+        {
+          "id": "dena-path",
+          "name": "Dena",
+          "aliases": "",
+          "role": "Supporting · delver",
+          "description": "Dena helps arrange Matt's early entry into the PlayPen and his first rifts.",
+          "details": "She recognizes the opportunity in a Talent other people have dismissed.",
+          "spoilerWarning": "Book 1 details."
+        },
+        {
+          "id": "eric-path",
+          "name": "Eric",
+          "aliases": "",
+          "role": "Supporting · delver",
+          "description": "Eric works with Dena to help Matt begin training in the Empire.",
+          "details": "His support gives Matt a practical entrance into the advancement system.",
+          "spoilerWarning": "Book 1 details."
+        },
+        {
+          "id": "mathew-path",
+          "name": "Mathew",
+          "aliases": "",
+          "role": "Supporting · delver",
+          "description": "Mathew is part of Melinda's group and shares a similar name with Matt.",
+          "details": "The similarity creates a small but memorable point of confusion during introductions.",
+          "spoilerWarning": "Book 1 details."
+        }
+      ]
+    },
+    {
+      "packId": "noobtown-series-v1",
+      "bookTitle": "Noobtown",
+      "authors": "Ryan Rimmel",
+      "characters": [
+        {
+          "id": "jim-noobtown",
+          "name": "Jim",
+          "aliases": "",
+          "role": "Protagonist · mayor and adventurer",
+          "description": "Jim wakes in a game-like world with an unwanted second chance and tries to rebuild a neglected starter settlement.",
+          "details": "His gamer instincts help him exploit rules, while his reluctance to hurt people complicates survival.",
+          "spoilerWarning": "Series details may include later-book developments."
+        },
+        {
+          "id": "shart",
+          "name": "Shart",
+          "aliases": "",
+          "role": "Supporting · demon familiar",
+          "description": "Shart is a demon bound to Jim who rides his shoulder, communicates mentally, and explains the rules while insulting him.",
+          "details": "His magical bond and storage ability make him useful and argumentative in equal measure.",
+          "spoilerWarning": "Early-series details."
+        },
+        {
+          "id": "badgelor",
+          "name": "Badgelor",
+          "aliases": "",
+          "role": "Supporting · war badger",
+          "description": "An intelligent badger companion who can grow into a much larger combat form.",
+          "details": "His love of grand titles and violence supplies the group with plenty of chaos.",
+          "spoilerWarning": "Early-series details."
+        },
+        {
+          "id": "sueleeta",
+          "name": "SueLeeta",
+          "aliases": "Sue Leeta",
+          "role": "Supporting · hunter",
+          "description": "An experienced hunter who contributes ranged combat, traps, and fieldcraft to Jim's circle.",
+          "details": "She is direct about Jim's plans and useful when an idea needs a reality check.",
+          "spoilerWarning": "Series details may include later-book developments."
+        },
+        {
+          "id": "fenris-noobtown",
+          "name": "Fenris",
+          "aliases": "",
+          "role": "Supporting · village defender",
+          "description": "Fenris helps protect Windfall and its residents, bringing steady field judgment to Jim's community.",
+          "details": "His family responsibilities keep the settlement's survival grounded in everyday needs.",
+          "spoilerWarning": "Series details may include later-book developments."
+        },
+        {
+          "id": "bashara-noobtown",
+          "name": "Bashara",
+          "aliases": "",
+          "role": "Supporting · mage",
+          "description": "Bashara is a capable mage whose knowledge becomes useful to Jim's settlement.",
+          "details": "Her formal magic complements Jim's physical and improvisational style.",
+          "spoilerWarning": "Series details may include later-book developments."
+        },
+        {
+          "id": "durg-noobtown",
+          "name": "Durg",
+          "aliases": "",
+          "role": "Antagonist · bandit leader",
+          "description": "Durg leads bandits who threaten the fragile community Jim is trying to protect.",
+          "details": "The conflict presses Jim to choose between negotiation and force.",
+          "spoilerWarning": "Early-series details."
+        },
+        {
+          "id": "sion-noobtown",
+          "name": "Sion",
+          "aliases": "",
+          "role": "Supporting · local authority",
+          "description": "Sion is a local figure whose knowledge helps Jim understand the rules around the village.",
+          "details": "His presence connects Jim's immediate problems to the settlement's history.",
+          "spoilerWarning": "Early-series details."
+        }
+      ]
+    },
+    {
+      "packId": "chrysalis-series-v1",
+      "bookTitle": "Chrysalis",
+      "authors": "RinoZ",
+      "characters": [
+        {
+          "id": "anthony-chrysalis",
+          "name": "Anthony",
+          "aliases": "",
+          "role": "Protagonist · reincarnated ant",
+          "description": "Anthony is a human reborn as a worker ant in a monster-filled dungeon and tries to understand his new body and System.",
+          "details": "Humor, stubborn curiosity, and protectiveness gradually turn his solitary survival into a colony story.",
+          "spoilerWarning": "Series details may include later-book developments."
+        },
+        {
+          "id": "tiny-chrysalis",
+          "name": "Tiny",
+          "aliases": "",
+          "role": "Supporting · monster companion",
+          "description": "Tiny is a powerful, loyal monster companion who becomes part of Anthony's strange found family.",
+          "details": "Anthony's attempts to help him grow stronger bring affection and exasperation.",
+          "spoilerWarning": "Series details may include later-book developments."
+        },
+        {
+          "id": "crinis-chrysalis",
+          "name": "Crinis",
+          "aliases": "",
+          "role": "Supporting · monster companion",
+          "description": "Crinis is an unusual and dangerous companion whose abilities make her formidable.",
+          "details": "Her connection with Anthony reveals more personality than her frightening appearance suggests.",
+          "spoilerWarning": "Later-volume details."
+        },
+        {
+          "id": "vibrant-chrysalis",
+          "name": "Vibrant",
+          "aliases": "",
+          "role": "Supporting · ant and friend",
+          "description": "Vibrant is an enthusiastic ant and an important member of Anthony's community.",
+          "details": "Her relationships link Anthony's plans to the colony's emerging identity.",
+          "spoilerWarning": "Later-volume details."
+        },
+        {
+          "id": "ant-queen-chrysalis",
+          "name": "The Queen",
+          "aliases": "Ant Queen",
+          "role": "Supporting · colony leader",
+          "description": "The Queen is the authority at the center of the ant colony and influences what it may become.",
+          "details": "Anthony's relationship with the colony's structure changes as his abilities and loyalties develop.",
+          "spoilerWarning": "Series details may include later-book developments."
+        },
+        {
+          "id": "enid-chrysalis",
+          "name": "Enid",
+          "aliases": "",
+          "role": "Supporting · human survivor",
+          "description": "Enid is a human survivor whose life becomes connected to the dungeon's expanding dangers.",
+          "details": "Her experiences broaden the story beyond Anthony's immediate underground world.",
+          "spoilerWarning": "Series details may include later-book developments."
+        },
+        {
+          "id": "alberton-chrysalis",
+          "name": "Alberton",
+          "aliases": "",
+          "role": "Supporting · Legion loremaster",
+          "description": "Alberton is a loremaster asked to interpret reports of an unusually large ant and the risks below ground.",
+          "details": "His work shows how surface authorities respond to the dungeon's creatures.",
+          "spoilerWarning": "Book 1 details."
+        },
+        {
+          "id": "titus-chrysalis",
+          "name": "Titus",
+          "aliases": "",
+          "role": "Supporting · Legion commander",
+          "description": "Titus commands a Legion force investigating the dungeon.",
+          "details": "His decisions connect Anthony's underground story to organized human forces above.",
+          "spoilerWarning": "Book 1 details."
+        },
+        {
+          "id": "formo-chrysalis",
+          "name": "Formo",
+          "aliases": "",
+          "role": "Supporting · core shaper",
+          "description": "Formo is a Sophos whose knowledge concerns monster cores and the way mana can change them.",
+          "details": "His ideas help Anthony frame the limits and possibilities of mind magic.",
+          "spoilerWarning": "Book 1 details."
+        }
+      ]
+    }
+  ]
+}

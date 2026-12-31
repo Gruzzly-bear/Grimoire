@@ -1,0 +1,7 @@
+# Decision 0007 — Optional LitRPG starter packs
+
+The Codex offers an optional built-in catalog with first-volume packs for seven requested LitRPG series, plus three earlier starter picks. The combined importable library now covers 16 series and 187 characters, including series-wide cast entries for additional popular LitRPGs. Readers match each pack section to a detected series group, review its volume count, or skip it. Applying a match fills missing series labels on inferred member volumes and stores characters under the series key. Pack-to-series choices and explicit skips are retained locally by stable pack ID for later imports. Imported characters remain in local Room storage. Existing local JSON and explicit direct HTTPS pack imports remain available.
+
+Entries are original summaries and do not include book excerpts or cover art. The original seven packs focus on named central and supporting first-volume cast members. New series packs include recurring cast members and mark spoiler-sensitive profiles for explicit reveal. The catalog does not claim to catalogue every incidental one-scene character or creature. Sources and scope are recorded in `docs/litrpg-starter-pack-sources.md`.
+
+Character names and listed aliases are searched through the book using Readium and given a subtle underline. Tapping a match opens its local character sheet from the reader. Chapter-aware spoiler gating and stronger versioned pack updates need separate work. Readers can add, edit, or remove entries.

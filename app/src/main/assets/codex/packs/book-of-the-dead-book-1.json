@@ -1,0 +1,72 @@
+{
+  "format": "grimoire-character-pack",
+  "schemaVersion": 1,
+  "packId": "book-of-the-dead-awakening-v1",
+  "bookTitle": "Book of the Dead: Awakening",
+  "authors": "RinoZ",
+  "characters": [
+    {
+      "id": "tyron-steelarm",
+      "name": "Tyron Steelarm",
+      "aliases": "",
+      "role": "Protagonist · Necromancer",
+      "description": "An eighteen-year-old preparing to follow his parents into the Slayer ranks when his Awakening grants him the forbidden Necromancer Class. Tyron refuses to surrender the future he has been given and leaves home to learn what the class can do.",
+      "details": "He begins without a mentor or a reliable guide to necromancy, so progress comes through reading, experimentation, and painful mistakes. Tyron wants to prove that a feared class does not dictate a person's morals, but survival pressures him to hide and make hard choices.",
+      "spoilerWarning": "Book 1 reveals how the authorities respond to Tyron's class and tests the loyalties of his family and friends."
+    },
+    {
+      "id": "dove",
+      "name": "Dove",
+      "aliases": "Dahved Levan",
+      "role": "Supporting · Bound spirit and mentor",
+      "description": "A former Summoner whose spirit is drawn into Tyron's early necromantic work. Dove has practical experience, a sharp sense of humor, and opinions of his own, making him a companion rather than a silent servant.",
+      "details": "He teaches Tyron how to think about magic and danger while also making clear that being bound limits his freedom. Their partnership brings guidance and companionship, with an ethical tension Tyron cannot solve simply by having good intentions.",
+      "spoilerWarning": "The nature and limits of Dove's bond, and Tyron's responsibility for it, are central Book 1 developments."
+    },
+    {
+      "id": "magnin-steelarm",
+      "name": "Magnin Steelarm",
+      "aliases": "",
+      "role": "Supporting · Slayer and father",
+      "description": "Tyron's father, a renowned Slayer whose work against dangerous creatures has kept him away from home for long stretches. He has helped shape the path Tyron expected to follow.",
+      "details": "Magnin's public duty and private love for his son come into conflict when Tyron's class becomes known. His choices show the personal cost of living under a system that compels Slayers to obey orders.",
+      "spoilerWarning": "Book 1 contains major spoilers about Magnin's response to Tyron's flight."
+    },
+    {
+      "id": "beory-steelarm",
+      "name": "Beory Steelarm",
+      "aliases": "",
+      "role": "Supporting · Sorceress and mother",
+      "description": "Tyron's mother, a powerful Sorceress and one of the people whose knowledge and example shaped his early life. Her family role becomes complicated when the authorities classify her son's new magic as a crime.",
+      "details": "Beory's choices reveal that strength and obedience are not the same thing. Her care for Tyron is expressed through actions under pressure rather than an easy escape from the rules around her.",
+      "spoilerWarning": "Book 1 contains major spoilers about Beory's response to the order concerning Tyron."
+    },
+    {
+      "id": "elsbeth",
+      "name": "Elsbeth",
+      "aliases": "",
+      "role": "Supporting · Friend from Foxbridge",
+      "description": "A friend Tyron leaves behind when he flees Foxbridge. Her perspective helps show the cost of his decision to keep the Necromancer Class and the uncertainty faced by people who remain in the town.",
+      "details": "Elsbeth's connection to Tyron is personal, but she is not simply a messenger for his story. Her own safety and judgment matter as the community reacts to his disappearance.",
+      "spoilerWarning": "Her later choices and involvement beyond the opening are intentionally omitted."
+    },
+    {
+      "id": "yor",
+      "name": "Yor",
+      "aliases": "",
+      "role": "Supporting · Vampire",
+      "description": "A vampire Tyron encounters during his flight. Yor introduces him to a different set of supernatural rules and relationships from those he knew in Foxbridge.",
+      "details": "Their early connection is shaped by debts and leverage as much as trust. Treat this as a first-book introduction, since later alliances and personal details are outside this pack's intended reading range.",
+      "spoilerWarning": "Yor's position and relationship to Tyron change after Book 1."
+    },
+    {
+      "id": "the-mayor",
+      "name": "The Mayor of Foxbridge",
+      "aliases": "",
+      "role": "Antagonist · Local authority",
+      "description": "The town official who reports Tyron's forbidden class to higher authorities. His decision helps turn Tyron's private awakening into a public pursuit.",
+      "details": "The mayor represents the pressure ordinary institutions face to enforce the rules around classes. His actions also make clear how much influence and fear can be concentrated in a small town.",
+      "spoilerWarning": "A decisive confrontation follows the report about Tyron's class."
+    }
+  ]
+}

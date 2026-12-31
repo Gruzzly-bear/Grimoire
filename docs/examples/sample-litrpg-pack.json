@@ -1,0 +1,27 @@
+{
+  "format": "grimoire-character-pack",
+  "schemaVersion": 1,
+  "packId": "example-litrpg-first-delve",
+  "bookTitle": "The First Delve",
+  "authors": "Grimoire Example",
+  "characters": [
+    {
+      "id": "nara-vell",
+      "name": "Nara Vell",
+      "aliases": "Nara",
+      "role": "Delver, rank one",
+      "description": "A cautious new delver who maps every room before choosing a route.",
+      "details": "Ability: Echo Map. Nara can sense the outline of an adjacent room.",
+      "spoilerWarning": "Nara's first party changes after the trial."
+    },
+    {
+      "id": "brindle",
+      "name": "Brindle",
+      "aliases": "The Moth",
+      "role": "Guide",
+      "description": "A lantern-winged guide who knows the old paths beneath the arena.",
+      "details": "Keeps a private record of every route taken by the challengers.",
+      "spoilerWarning": "Brindle has a connection to the arena's founders."
+    }
+  ]
+}
