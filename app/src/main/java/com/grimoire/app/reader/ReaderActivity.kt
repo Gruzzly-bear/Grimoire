@@ -139,6 +139,7 @@ import com.grimoire.app.data.AnnotationEntity
 import com.grimoire.app.data.GrimoireDatabase
 import com.grimoire.app.data.EpubImportRepository
 import com.grimoire.app.data.SeriesMetadataResolver
+import com.grimoire.app.data.getFloatCompatible
 import com.grimoire.app.codex.CodexActivity
 import com.grimoire.app.core.theme.GrimoireTheme
 import com.grimoire.app.core.theme.AppThemeMode
@@ -217,8 +218,8 @@ class ReaderActivity : FragmentActivity() {
         }
         val speechSettings = getSharedPreferences("reader-settings", MODE_PRIVATE)
         selectedSpeechVoice = speechSettings.getString("speech_voice", null)
-        speechRate = speechSettings.getFloat("speech_rate", 1f).coerceIn(0.5f, 2f)
-        speechPitch = speechSettings.getFloat("speech_pitch", 1f).coerceIn(0.5f, 2f)
+        speechRate = speechSettings.getFloatCompatible("speech_rate", 1f).coerceIn(0.5f, 2f)
+        speechPitch = speechSettings.getFloatCompatible("speech_pitch", 1f).coerceIn(0.5f, 2f)
         val speechEnginePackage = speechSettings.getString("speech_engine", null)
         textToSpeech = TextToSpeech(this, { status ->
             speechReady = status == TextToSpeech.SUCCESS
@@ -532,8 +533,8 @@ class ReaderActivity : FragmentActivity() {
         // voice, rate and pitch that the preview just saved.
         val settings = getSharedPreferences("reader-settings", MODE_PRIVATE)
         selectedSpeechVoice = settings.getString("speech_voice", null)
-        speechRate = settings.getFloat("speech_rate", 1f).coerceIn(0.5f, 2f)
-        speechPitch = settings.getFloat("speech_pitch", 1f).coerceIn(0.5f, 2f)
+        speechRate = settings.getFloatCompatible("speech_rate", 1f).coerceIn(0.5f, 2f)
+        speechPitch = settings.getFloatCompatible("speech_pitch", 1f).coerceIn(0.5f, 2f)
         engine.setSpeechRate(speechRate)
         engine.setPitch(speechPitch)
         val preferredLocale = resources.configuration.locales[0] ?: Locale.getDefault()
@@ -1128,7 +1129,7 @@ class ReaderActivity : FragmentActivity() {
                     ?: if (preferences.getBoolean("dark_theme", true)) AppThemeMode.DUSK else AppThemeMode.LIGHT
                 val palette = AppPalette.fromId(preferences.getString("theme_palette", null))
                 val dynamic = preferences.getBoolean("dynamic_colors", false)
-                val fontScale = preferences.getFloat("ui_font_scale", 1f)
+                val fontScale = preferences.getFloatCompatible("ui_font_scale", 1f)
                 GrimoireTheme(mode = appThemeMode, palette = palette, useDynamicColors = dynamic, uiFontScale = fontScale) {
                 val updatePreferences: (EpubPreferences) -> Unit = { updated ->
                     val pageAppearanceChanged = updated.theme != currentPreferences.theme ||
@@ -1452,10 +1453,11 @@ private fun ReaderControls(
     var selectedSavedRecap by remember { mutableStateOf<AnnotationEntity?>(null) }
     val topInset = WindowInsets.statusBars.asPaddingValues().calculateTopPadding()
     val bottomInset = WindowInsets.navigationBars.asPaddingValues().calculateBottomPadding()
-    val controlDuration = motionDurationMillis(220)
-    val fadeDuration = motionDurationMillis(140)
+    val controlDuration = motionDurationMillis(155)
+    val fadeDuration = motionDurationMillis(125)
+    val fadeOutDuration = motionDurationMillis(115)
     val controlMotion = tween<IntOffset>(durationMillis = controlDuration, easing = CubicBezierEasing(0.2f, 0f, 0f, 1f))
-    val controlFadeOut = tween<Float>(durationMillis = controlDuration, easing = CubicBezierEasing(0.2f, 0f, 0f, 1f))
+    val controlFadeOut = tween<Float>(durationMillis = fadeOutDuration, easing = CubicBezierEasing(0.2f, 0f, 0f, 1f))
     Box(modifier = Modifier.fillMaxSize()) {
         AnimatedVisibility(
             visible = visible,

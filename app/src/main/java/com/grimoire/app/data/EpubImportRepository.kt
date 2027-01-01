@@ -28,7 +28,8 @@ import java.util.UUID
 data class ImportReport(
     val added: Int,
     val duplicates: Int,
-    val failed: List<String>
+    val failed: List<String>,
+    val refreshedCovers: Int = 0
 )
 
 data class ImportProgress(val stage: String, val completed: Int = 0, val total: Int? = null, val currentFile: String? = null)
@@ -100,6 +101,7 @@ class EpubImportRepository(context: Context, private val books: BookDao, private
     private suspend fun importCandidates(candidates: List<ImportCandidate>, onProgress: (ImportProgress) -> Unit): ImportReport {
         var added = 0
         var duplicates = 0
+        var refreshedCovers = 0
         val failed = mutableListOf<String>()
         onProgress(ImportProgress(if (candidates.isEmpty()) "No EPUB files found" else "Found ${candidates.size} EPUBs", total = candidates.size))
         candidates.forEachIndexed { index, candidate ->
@@ -111,6 +113,7 @@ class EpubImportRepository(context: Context, private val books: BookDao, private
                 when (importOne(candidate)) {
                     ImportResult.Added -> added++
                     ImportResult.Duplicate -> duplicates++
+                    ImportResult.Refreshed -> refreshedCovers++
                 }
             } catch (error: CancellationException) {
                 throw error
@@ -118,13 +121,17 @@ class EpubImportRepository(context: Context, private val books: BookDao, private
                 failed += "${candidate.name}: ${error.message ?: "could not register EPUB"}"
             }
         }
-        return ImportReport(added, duplicates, failed)
+        return ImportReport(added, duplicates, failed, refreshedCovers)
     }
 
     private suspend fun importOne(candidate: ImportCandidate): ImportResult {
-        if (books.findBySourceUri(candidate.uri.toString()) != null) return ImportResult.Duplicate
+        books.findBySourceUri(candidate.uri.toString())?.let { existing ->
+            return if (restoreMissingCover(existing, candidate)) ImportResult.Refreshed else ImportResult.Duplicate
+        }
         val hash = contentHash(candidate.uri)
-        if (books.findByHash(hash) != null) return ImportResult.Duplicate
+        books.findByHash(hash)?.let { existing ->
+            return if (restoreMissingCover(existing, candidate)) ImportResult.Refreshed else ImportResult.Duplicate
+        }
         val publication = openPublication(candidate.uri, allowUserInteraction = false)
         val name = candidate.name
         val title = publication.metadata.title?.takeIf(String::isNotBlank) ?: name
@@ -171,6 +178,14 @@ class EpubImportRepository(context: Context, private val books: BookDao, private
             throw error
         }
         return ImportResult.Added
+    }
+
+    private suspend fun restoreMissingCover(book: BookEntity, candidate: ImportCandidate): Boolean {
+        if (book.coverPath?.let(::File)?.isFile == true) return false
+        val publication = openPublication(candidate.uri, allowUserInteraction = false)
+        val coverPath = saveCover(book.id, publication.cover())
+        books.restoreSourceAndCover(book.id, candidate.uri.toString(), candidate.treeUri, candidate.name, coverPath)
+        return coverPath != null
     }
 
     suspend fun scanForSeries(onProgress: (ImportProgress) -> Unit = {}): SeriesScanReport = withContext(Dispatchers.IO) {
@@ -533,5 +548,6 @@ class EpubImportRepository(context: Context, private val books: BookDao, private
     private sealed interface ImportResult {
         data object Added : ImportResult
         data object Duplicate : ImportResult
+        data object Refreshed : ImportResult
     }
 }

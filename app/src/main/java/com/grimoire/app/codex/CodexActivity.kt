@@ -64,6 +64,7 @@ import com.grimoire.app.data.GrimoireDatabase
 import com.grimoire.app.data.SeriesMetadataResolver
 import com.grimoire.app.data.SeriesMetadata
 import com.grimoire.app.data.CharacterScopeResolver
+import com.grimoire.app.data.getFloatCompatible
 import kotlinx.coroutines.launch
 import java.util.Locale
 
@@ -79,7 +80,7 @@ class CodexActivity : ComponentActivity() {
                 ?: if (uiPreferences.getBoolean("dark_theme", true)) AppThemeMode.DUSK else AppThemeMode.LIGHT
             val palette = AppPalette.fromId(uiPreferences.getString("theme_palette", null))
             val dynamic = uiPreferences.getBoolean("dynamic_colors", false)
-            val fontScale = uiPreferences.getFloat("ui_font_scale", 1f)
+            val fontScale = uiPreferences.getFloatCompatible("ui_font_scale", 1f)
             GrimoireTheme(mode = appThemeMode, palette = palette, useDynamicColors = dynamic, uiFontScale = fontScale) {
                 CharacterCodexScreen(
                     bookId = bookId,

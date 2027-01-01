@@ -127,6 +127,7 @@ import com.grimoire.app.data.CollectionEntity
 import com.grimoire.app.data.CatalogBook
 import com.grimoire.app.data.GrimoireDatabase
 import com.grimoire.app.data.LibraryBackupRepository
+import com.grimoire.app.data.getFloatCompatible
 import com.grimoire.app.data.OpenLibraryRepository
 import com.grimoire.app.data.SeriesMetadata
 import com.grimoire.app.data.SeriesMatchInput
@@ -257,10 +258,10 @@ class MainActivity : androidx.activity.ComponentActivity() {
             var appPalette by rememberSaveable { mutableStateOf(AppPalette.fromId(uiPreferences.getString("theme_palette", null))) }
             var favoriteSeriesKeys by rememberSaveable { mutableStateOf(readFavoriteSeriesKeys(uiPreferences.getString("favorite_series_keys", null))) }
             var useDynamicColors by rememberSaveable { mutableStateOf(uiPreferences.getBoolean("dynamic_colors", false)) }
-            var uiFontScale by rememberSaveable { mutableStateOf(uiPreferences.getFloat("ui_font_scale", 1f).coerceIn(0.85f, 1.3f)) }
+            var uiFontScale by rememberSaveable { mutableStateOf(uiPreferences.getFloatCompatible("ui_font_scale", 1f).coerceIn(0.85f, 1.3f)) }
             var reduceMotion by rememberSaveable { mutableStateOf(uiPreferences.getBoolean("reduce_motion", false)) }
             var showProgress by rememberSaveable { mutableStateOf(uiPreferences.getBoolean("show_progress", true)) }
-            var coverScale by rememberSaveable { mutableStateOf(uiPreferences.getFloat("cover_scale", 1f)) }
+            var coverScale by rememberSaveable { mutableStateOf(uiPreferences.getFloatCompatible("cover_scale", 1f)) }
             var keepScreenOn by rememberSaveable { mutableStateOf(readerSettings.getBoolean("keep_screen_on", false)) }
             var autoUpdateCheck by rememberSaveable { mutableStateOf(uiPreferences.getBoolean("auto_update_check", true)) }
             var updateCheckBusy by remember { mutableStateOf(false) }
@@ -322,6 +323,7 @@ class MainActivity : androidx.activity.ComponentActivity() {
                     runCatching {
                         val json = withContext(Dispatchers.IO) { JSONObject(LibraryBackupRepository.export(GrimoireDatabase.get(this@MainActivity))) }
                         json.put("uiPreferences", preferenceJson(uiPreferences.all))
+                        json.put("seriesFavorites", org.json.JSONArray(readFavoriteSeriesKeys(uiPreferences.getString("favorite_series_keys", null)).sorted()))
                         json.put("readerSettings", preferenceJson(getSharedPreferences("reader-settings", MODE_PRIVATE).all))
                         withContext(Dispatchers.IO) {
                             contentResolver.openOutputStream(uri)?.bufferedWriter(Charsets.UTF_8)?.use { it.write(json.toString(2)) }
@@ -341,9 +343,23 @@ class MainActivity : androidx.activity.ComponentActivity() {
                         val root = JSONObject(json)
                         val restored = withContext(Dispatchers.IO) { LibraryBackupRepository.restore(GrimoireDatabase.get(this@MainActivity), json) }
                         restorePreferences(uiPreferences, root.optJSONObject("uiPreferences"))
+                        root.optJSONArray("seriesFavorites")?.let { favorites ->
+                            uiPreferences.edit().putString("favorite_series_keys", favorites.toString()).apply()
+                        }
                         restorePreferences(getSharedPreferences("reader-settings", MODE_PRIVATE), root.optJSONObject("readerSettings"))
                         restored
                     }.onSuccess { count ->
+                        appThemeMode = uiPreferences.getString("theme_mode", null)?.let(AppThemeMode::fromId)
+                            ?: if (uiPreferences.getBoolean("dark_theme", true)) AppThemeMode.DUSK else AppThemeMode.LIGHT
+                        appPalette = AppPalette.fromId(uiPreferences.getString("theme_palette", null))
+                        favoriteSeriesKeys = readFavoriteSeriesKeys(uiPreferences.getString("favorite_series_keys", null))
+                        useDynamicColors = uiPreferences.getBoolean("dynamic_colors", false)
+                        uiFontScale = uiPreferences.getFloatCompatible("ui_font_scale", 1f).coerceIn(0.85f, 1.3f)
+                        reduceMotion = uiPreferences.getBoolean("reduce_motion", false)
+                        showProgress = uiPreferences.getBoolean("show_progress", true)
+                        coverScale = uiPreferences.getFloatCompatible("cover_scale", 1f)
+                        keepScreenOn = readerSettings.getBoolean("keep_screen_on", false)
+                        autoUpdateCheck = uiPreferences.getBoolean("auto_update_check", true)
                         android.widget.Toast.makeText(this@MainActivity, "Restored $count books and library data", android.widget.Toast.LENGTH_LONG).show()
                         recreate()
                     }
@@ -478,15 +494,18 @@ private fun readFavoriteSeriesKeys(json: String?): Set<String> = runCatching {
 
 private fun restorePreferences(preferences: android.content.SharedPreferences, values: JSONObject?) {
     if (values == null) return
+    val floatKeys = setOf("ui_font_scale", "cover_scale", "speech_rate", "speech_pitch")
     val editor = preferences.edit()
     values.keys().forEach { key ->
         when (val value = values.opt(key)) {
             is String -> editor.putString(key, value)
             is Boolean -> editor.putBoolean(key, value)
-            is Int -> editor.putInt(key, value)
-            is Long -> editor.putLong(key, value)
-            is Float -> editor.putFloat(key, value)
-            is Double -> editor.putFloat(key, value.toFloat())
+            is Number -> when {
+                key in floatKeys -> editor.putFloat(key, value.toFloat())
+                value is Int -> editor.putInt(key, value)
+                value is Long -> editor.putLong(key, value)
+                else -> editor.putFloat(key, value.toFloat())
+            }
         }
     }
     editor.apply()
@@ -815,7 +834,6 @@ private fun ShelfApp(
                         ShelfDestination.HOME -> HomeDashboard(
                             books = state.books,
                             collections = state.collections,
-                            annotations = dashboardAnnotations,
                             libraryFacts = homeLibraryFacts,
                             favoriteSeries = seriesGroups.filter { it.key in favoriteSeriesKeys },
                             onOpenFavoriteSeries = { group -> navigateTo(ShelfDestination.SERIES); sort = BookSort.SERIES; selectedSeriesKey = group.key },
@@ -823,7 +841,6 @@ private fun ShelfApp(
                             onContinue = continueBook?.let { book -> { onOpenBook(book) } },
                             onOpenShelf = { navigateTo(ShelfDestination.SHELF) },
                             onOpenCollection = { id -> selectedCollectionId = id; navigateTo(ShelfDestination.SHELF) },
-                            onOpenBookmarks = { navigateTo(ShelfDestination.BOOKMARKS) },
                             universes = homeUniverseLinks,
                             onBrowseUniverses = {
                                 seriesBrowseModeName = SeriesBrowseMode.UNIVERSE.name
@@ -1013,7 +1030,6 @@ private fun ShelfApp(
 private fun HomeDashboard(
     books: List<BookEntity>,
     collections: List<CollectionEntity>,
-    annotations: List<AnnotationEntity>,
     libraryFacts: HomeLibraryFacts,
     favoriteSeries: List<SeriesShelfGroup>,
     onOpenFavoriteSeries: (SeriesShelfGroup) -> Unit,
@@ -1021,7 +1037,6 @@ private fun HomeDashboard(
     onContinue: (() -> Unit)?,
     onOpenShelf: () -> Unit,
     onOpenCollection: (String) -> Unit,
-    onOpenBookmarks: () -> Unit,
     universes: List<Pair<String, Int>>,
     onBrowseUniverses: () -> Unit,
     onOpenUniverse: (String) -> Unit,
@@ -1062,9 +1077,7 @@ private fun HomeDashboard(
             Row(Modifier.fillMaxWidth().padding(vertical = 11.dp), verticalAlignment = Alignment.CenterVertically) {
                 CompactHomeStat("Books", books.size.toString(), Modifier.weight(1f), onOpenShelf)
                 Box(Modifier.width(1.dp).height(28.dp).background(MaterialTheme.colorScheme.outline))
-                CompactHomeStat("Collections", collections.size.toString(), Modifier.weight(1f), onOpenShelf)
-                Box(Modifier.width(1.dp).height(28.dp).background(MaterialTheme.colorScheme.outline))
-                CompactHomeStat("Marks", annotations.size.toString(), Modifier.weight(1f), onOpenBookmarks)
+                CompactHomeStat("Series", libraryFacts.seriesCount.toString(), Modifier.weight(1f), onBrowseSeries)
             }
         }
         Surface(

@@ -316,9 +316,10 @@ class LibraryViewModel(application: Application) : AndroidViewModel(application)
             try {
                 val result = operation { progress.value = it }
                 val importedText = "Added ${result.added} book${if (result.added == 1) "" else "s"}"
+                val refreshedText = if (result.refreshedCovers > 0) ", restored ${result.refreshedCovers} cover${if (result.refreshedCovers == 1) "" else "s"}" else ""
                 val duplicateText = if (result.duplicates > 0) ", skipped ${result.duplicates} duplicate${if (result.duplicates == 1) "" else "s"}" else ""
                 val failureText = if (result.failed.isNotEmpty()) ", ${result.failed.size} failed" else ""
-                message.value = importedText + duplicateText + failureText
+                message.value = importedText + refreshedText + duplicateText + failureText
                 if (result.failed.isNotEmpty()) message.value += ". ${result.failed.take(3).joinToString(". ")}"
                 completedImport.value = result
             } catch (error: CancellationException) {

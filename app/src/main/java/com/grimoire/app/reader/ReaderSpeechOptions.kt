@@ -1,5 +1,6 @@
 package com.grimoire.app.reader
 
+import com.grimoire.app.data.getFloatCompatible
 import android.content.Intent
 import android.speech.tts.TextToSpeech
 import android.speech.tts.Voice
@@ -45,8 +46,8 @@ fun ReaderSpeechOptions() {
     var engines by remember { mutableStateOf<List<TextToSpeech.EngineInfo>>(emptyList()) }
     var selectedEnginePackage by remember { mutableStateOf(preferences.getString("speech_engine", null)) }
     var selectedVoice by remember { mutableStateOf(preferences.getString("speech_voice", null)) }
-    var rate by remember { mutableStateOf(preferences.getFloat("speech_rate", 1f).coerceIn(0.5f, 2f)) }
-    var pitch by remember { mutableStateOf(preferences.getFloat("speech_pitch", 1f).coerceIn(0.5f, 2f)) }
+    var rate by remember { mutableStateOf(preferences.getFloatCompatible("speech_rate", 1f).coerceIn(0.5f, 2f)) }
+    var pitch by remember { mutableStateOf(preferences.getFloatCompatible("speech_pitch", 1f).coerceIn(0.5f, 2f)) }
     var editingVoice by remember { mutableStateOf<Voice?>(null) }
     var nameDraft by remember { mutableStateOf("") }
     var noteDraft by remember { mutableStateOf("") }

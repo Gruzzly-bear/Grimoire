@@ -72,6 +72,9 @@ interface BookDao {
     @Query("UPDATE books SET sourceAvailable = :available WHERE id = :id")
     suspend fun markSourceAvailability(id: String, available: Boolean)
 
+    @Query("UPDATE books SET sourceUri = :sourceUri, sourceTreeUri = :sourceTreeUri, sourceDisplayName = :displayName, sourceAvailable = 1, coverPath = :coverPath WHERE id = :id")
+    suspend fun restoreSourceAndCover(id: String, sourceUri: String, sourceTreeUri: String?, displayName: String, coverPath: String?)
+
     @Query("UPDATE books SET sourceUri = :sourceUri, sourceTreeUri = :sourceTreeUri, sourceDisplayName = :displayName, sourceAvailable = 1, title = :title, authors = :authors, coverPath = :coverPath, contentHash = :contentHash, publisher = :publisher, published = :published, language = :language, description = :description, identifier = :identifier, series = CASE WHEN series IS NULL OR trim(series) = '' THEN :series ELSE series END, seriesIndex = CASE WHEN series IS NULL OR trim(series) = '' THEN :seriesIndex ELSE seriesIndex END, universe = CASE WHEN universe IS NULL OR trim(universe) = '' THEN :universe ELSE universe END, genre = COALESCE(NULLIF(trim(genre), ''), :genre), tags = COALESCE(NULLIF(trim(tags), ''), :tags), locatorJson = CASE WHEN contentHash = :contentHash THEN locatorJson ELSE NULL END, preferencesJson = CASE WHEN contentHash = :contentHash THEN preferencesJson ELSE NULL END WHERE id = :id")
     suspend fun updateSource(
         id: String,
