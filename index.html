@@ -6,57 +6,121 @@
   <meta name="theme-color" content="#101012">
   <meta name="description" content="Grimoire is an offline-first EPUB reader and personal library for Android. Bring your own books, make reading yours, and keep your library on your device.">
   <title>Grimoire — Your books, your shelf</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="site.css">
 </head>
 <body>
+  <div class="grain" aria-hidden="true"></div>
+
   <header class="topbar">
-    <a class="wordmark" href="#top" aria-label="Grimoire home">GRIMOIRE</a>
+    <a class="wordmark" href="#top" aria-label="Grimoire home">
+      <span class="wordmark-glyph" aria-hidden="true">✦</span>
+      GRIMOIRE
+    </a>
     <nav aria-label="Main navigation">
-      <a href="#features">Features</a>
+      <a href="#preview">Reader</a>
       <a href="#screenshots">Screenshots</a>
+      <a href="#features">Features</a>
       <a class="nav-link" href="#download">Download</a>
     </nav>
   </header>
 
   <main id="top">
+    <!-- HERO -->
     <section class="hero">
-      <p class="eyebrow">AN ANDROID EPUB READER</p>
-      <h1>Your books.<br><span>Your shelf.</span></h1>
-      <p class="hero-copy">A personal library and a comfortable place to read. Bring your own EPUBs, shape the reader to fit each book, and keep your reading life on your device.</p>
-      <div class="hero-actions">
-        <a class="button button-primary" href="https://github.com/Gruzzly-bear/Grimoire/releases/download/v0.1.0/Grimoire-v0.1.0.apk">Download Grimoire <span aria-hidden="true">↗</span></a>
-        <a class="button button-quiet" href="#features">Explore features</a>
+      <div class="hero-content">
+        <p class="eyebrow"><span class="dot" aria-hidden="true"></span> ANDROID EPUB READER</p>
+        <h1>Your books.<br><em>Your shelf.</em></h1>
+        <p class="hero-copy">Bring your own DRM-free EPUBs, make each page comfortable, and keep a large library in order.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="https://github.com/Gruzzly-bear/Grimoire/releases/download/v0.1.0/Grimoire-v0.1.0.apk">
+            Download APK <span aria-hidden="true">↗</span>
+          </a>
+          <a class="button button-quiet" href="#features">
+            Explore features
+          </a>
+        </div>
       </div>
-      <p class="hero-note">DRM-free EPUB 2 &amp; 3 <span>·</span> Offline-first <span>·</span> No account</p>
+
+      <div class="hero-visual">
+        <figure class="device-frame">
+          <img src="assets/screenshots/grimoire-home.png" alt="Grimoire Home screen with Continue Reading, book and series counts, universes, Character Codex, and Series favorites" loading="eager">
+        </figure>
+      </div>
     </section>
 
+    <!-- INTERACTIVE READER PREVIEW -->
+    <section class="preview-band" id="preview" aria-labelledby="preview-title">
+      <div class="section-heading">
+        <h2 id="preview-title">Set the page your way.</h2>
+        <p>Adjust type size, alignment, and page tone. Reading settings stay with each book.</p>
+      </div>
+
+      <div class="reader-demo" data-theme="midnight">
+        <div class="reader-controls" role="toolbar" aria-label="Reader preview controls">
+          <div class="control-group" aria-label="Page theme">
+            <button type="button" class="chip is-active" data-set-theme="midnight">Midnight</button>
+            <button type="button" class="chip" data-set-theme="sepia">Sepia</button>
+            <button type="button" class="chip" data-set-theme="slate">Slate</button>
+          </div>
+          <div class="control-group" aria-label="Font size">
+            <button type="button" class="chip" data-size="-1" aria-label="Decrease font size">A−</button>
+            <span class="mono-readout" id="size-readout">19px</span>
+            <button type="button" class="chip" data-size="1" aria-label="Increase font size">A+</button>
+          </div>
+          <div class="control-group" aria-label="Page alignment">
+            <button type="button" class="chip is-active" data-set-align="left">Left</button>
+            <button type="button" class="chip" data-set-align="justify">Justify</button>
+          </div>
+        </div>
+
+        <article class="reader-page" id="reader-page">
+          <header class="page-running-head">
+            <span>READER PREVIEW</span>
+            <span>EPUB 2 &amp; 3</span>
+          </header>
+          <p>Find a comfortable pace, a clear page, and your place in the story.</p>
+          <footer class="page-running-foot">
+            <span id="theme-label">Midnight</span>
+          </footer>
+        </article>
+      </div>
+    </section>
+
+    <!-- SCREENSHOTS -->
     <section class="showcase" id="screenshots" aria-labelledby="screenshots-title">
       <div class="section-heading">
-        <p class="eyebrow">A LOOK INSIDE</p>
         <h2 id="screenshots-title">A library that feels like yours.</h2>
-        <p>Pick up where you left off, find a series, and make your own order out of a big shelf.</p>
+        <p>Click a screen to view it full size.</p>
       </div>
       <div class="screenshots">
-        <figure class="shot shot-home">
-          <img src="assets/screenshots/grimoire-home.png" alt="Grimoire Home screen with Continue Reading, book and series counts, universes, Character Codex, and Series favorites">
+        <figure class="shot">
+          <button class="shot-trigger" type="button" data-lightbox="assets/screenshots/grimoire-home.png" data-caption="Home — Continue reading, jump to a universe, or open a favorite series.">
+            <img src="assets/screenshots/grimoire-home.png" alt="Grimoire Home screen with Continue Reading, book and series counts, universes, Character Codex, and Series favorites" loading="lazy">
+          </button>
           <figcaption><strong>Home</strong><span>Continue reading, jump to a universe, or open a favorite series.</span></figcaption>
         </figure>
         <figure class="shot">
-          <img src="assets/screenshots/grimoire-series-genres.png" alt="Grimoire Series screen grouped by genre, including fantasy, LitRPG, and science fiction">
+          <button class="shot-trigger" type="button" data-lightbox="assets/screenshots/grimoire-series-genres.png" data-caption="Browse by genre — Move through a large collection by genre, tag, universe, or your own groups.">
+            <img src="assets/screenshots/grimoire-series-genres.png" alt="Grimoire Series screen grouped by genre, including fantasy, LitRPG, and science fiction" loading="lazy">
+          </button>
           <figcaption><strong>Browse by genre</strong><span>Move through a large collection by genre, tag, universe, or your own groups.</span></figcaption>
         </figure>
         <figure class="shot">
-          <img src="assets/screenshots/grimoire-series-list.png" alt="Grimoire series list showing book covers, authors, book counts, genres, and favorite stars">
+          <button class="shot-trigger" type="button" data-lightbox="assets/screenshots/grimoire-series-list.png" data-caption="Series shelf — See the books together, mark favorites, and tidy up metadata when a group needs help.">
+            <img src="assets/screenshots/grimoire-series-list.png" alt="Grimoire series list showing book covers, authors, book counts, genres, and favorite stars" loading="lazy">
+          </button>
           <figcaption><strong>Series shelf</strong><span>See the books together, mark favorites, and tidy up metadata when a group needs help.</span></figcaption>
         </figure>
       </div>
     </section>
 
+    <!-- FEATURES -->
     <section class="features" id="features" aria-labelledby="features-title">
       <div class="section-heading">
-        <p class="eyebrow">MADE FOR READING</p>
         <h2 id="features-title">Useful tools. Your way.</h2>
-        <p>Grimoire keeps the reading experience at the center and puts library tools close by.</p>
       </div>
       <div class="feature-grid">
         <article class="feature">
@@ -92,26 +156,85 @@
       </div>
     </section>
 
+    <!-- PRIVACY -->
     <section class="privacy" aria-labelledby="privacy-title">
-      <p class="eyebrow">PRIVATE BY DEFAULT</p>
-      <h2 id="privacy-title">Your library stays on your device.</h2>
+      <h2 id="privacy-title">Private by default.</h2>
       <p>No account, ads, analytics, or cloud library. Grimoire goes online only for lookups you request, character packs you choose to download, and an optional release check.</p>
     </section>
 
+    <!-- CLOSING CTA -->
     <section class="closing" id="download">
       <div>
-        <p class="eyebrow">FOR ANDROID</p>
         <h2>Make room for one more chapter.</h2>
-        <p class="download-copy">Get the latest Grimoire APK from the releases page.</p>
+        <p class="download-copy">Download the APK for Android 7.0 and newer.</p>
       </div>
-      <a class="button button-primary" href="https://github.com/Gruzzly-bear/Grimoire/releases/download/v0.1.0/Grimoire-v0.1.0.apk">Download APK <span aria-hidden="true">↗</span></a>
+      <div class="closing-actions">
+        <a class="button button-primary button-lg" href="https://github.com/Gruzzly-bear/Grimoire/releases/download/v0.1.0/Grimoire-v0.1.0.apk">Download APK <span aria-hidden="true">↗</span></a>
+        <a class="text-link" href="https://github.com/Gruzzly-bear/Grimoire/releases" target="_blank" rel="noopener">View all releases</a>
+      </div>
     </section>
   </main>
 
   <footer>
-    <a class="wordmark" href="#top">GRIMOIRE</a>
-    <p>Your books, on your device.</p>
-    <a href="#download">Get the app ↑</a>
+    <a class="wordmark" href="#top"><span class="wordmark-glyph" aria-hidden="true">✦</span> GRIMOIRE</a>
+    <a href="#top">Back to top ↑</a>
   </footer>
+
+  <!-- LIGHTBOX -->
+  <dialog class="lightbox" id="lightbox" aria-label="Screenshot preview">
+    <button class="lightbox-close" type="button" id="lightbox-close" aria-label="Close preview">✕</button>
+    <img id="lightbox-img" src="" alt="">
+    <p id="lightbox-caption"></p>
+  </dialog>
+
+  <script>
+    // Reader demo controls
+    const demo = document.querySelector('.reader-demo');
+    const page = document.getElementById('reader-page');
+    const sizeReadout = document.getElementById('size-readout');
+    const themeLabel = document.getElementById('theme-label');
+    let fontSize = 19;
+
+    document.querySelectorAll('[data-set-theme]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const theme = btn.dataset.setTheme;
+        demo.dataset.theme = theme;
+        themeLabel.textContent = btn.textContent;
+        btn.parentElement.querySelectorAll('.chip').forEach(b => b.classList.toggle('is-active', b === btn));
+      });
+    });
+
+    document.querySelectorAll('[data-set-align]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        page.style.textAlign = btn.dataset.setAlign;
+        btn.parentElement.querySelectorAll('.chip').forEach(b => b.classList.toggle('is-active', b === btn));
+      });
+    });
+
+    document.querySelectorAll('[data-size]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        fontSize = Math.min(25, Math.max(15, fontSize + Number(btn.dataset.size) * 2));
+        page.style.setProperty('--reader-size', fontSize + 'px');
+        sizeReadout.textContent = fontSize + 'px';
+      });
+    });
+
+    // Screenshot lightbox
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightbox-img');
+    const lightboxCaption = document.getElementById('lightbox-caption');
+
+    document.querySelectorAll('[data-lightbox]').forEach(trigger => {
+      trigger.addEventListener('click', () => {
+        lightboxImg.src = trigger.dataset.lightbox;
+        lightboxImg.alt = trigger.querySelector('img').alt;
+        lightboxCaption.textContent = trigger.dataset.caption;
+        lightbox.showModal();
+      });
+    });
+
+    document.getElementById('lightbox-close').addEventListener('click', () => lightbox.close());
+    lightbox.addEventListener('click', e => { if (e.target === lightbox) lightbox.close(); });
+  </script>
 </body>
 </html>
