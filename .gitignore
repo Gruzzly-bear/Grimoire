@@ -14,3 +14,5 @@ secrets.properties
 .codex-attachments/
 .codex/
 /dist/
+
+!/release/*.apk
